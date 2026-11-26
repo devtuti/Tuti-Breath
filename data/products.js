@@ -4,116 +4,899 @@
 // =====================================================
 const PRODUCTS = [
   {
-    id:"p1",
+  id: "p69",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Prada",
+  name: "Paradoxe",
+  tags: ["prada", "paradoxe", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/prada paradoxe.jpg",
+  sizes: [
+    { label: "10 мл", price: 636 },
+    { label: "12 мл", price: 795 },
+    { label: "15 мл", price: 957 },
+    { label: "20 мл", price: 1275 },
+    { label: "25 мл", price: 1593 },
+    { label: "30 мл", price: 1911 },
+    { label: "50 мл", price: 3186 },
+    { label: "100 мл", price: 6375 }
+  ],
+  sale: false,
+  featured: false
+}, 
+
+  {
+  id: "p68",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Parfums de Marly",
+  name: "Oriana",
+  tags: ["parfums de marly", "oriana", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/parfums de marly oriana.jpg",
+  sizes: [
+    { label: "10 мл", price: 396 },
+    { label: "12 мл", price: 495 },
+    { label: "15 мл", price: 597 },
+    { label: "20 мл", price: 795 },
+    { label: "25 мл", price: 993 },
+    { label: "30 мл", price: 1191 },
+    { label: "50 мл", price: 1986 },
+    { label: "100 мл", price: 3975 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p67",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Montale",
+  name: "Soleil de Capri",
+  tags: ["montale", "soleil de capri", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/montale soleil de capri.jpg",
+  sizes: [
+    { label: "10 мл", price: 252 },
+    { label: "12 мл", price: 315 },
+    { label: "15 мл", price: 381 },
+    { label: "20 мл", price: 507 },
+    { label: "25 мл", price: 633 },
+    { label: "30 мл", price: 759 },
+    { label: "50 мл", price: 1266 },
+    { label: "100 мл", price: 2535 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p66",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Lacoste",
+  name: "Pour Femme",
+  tags: ["lacoste", "pour femme", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/lacoste pour femme.jpg",
+  sizes: [
+    { label: "10 мл", price: 288 },
+    { label: "12 мл", price: 360 },
+    { label: "15 мл", price: 435 },
+    { label: "20 мл", price: 579 },
+    { label: "25 мл", price: 723 },
+    { label: "30 мл", price: 867 },
+    { label: "50 мл", price: 1446 },
+    { label: "100 мл", price: 2895 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p65",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Nejma",
+  name: "Nejma 7",
+  tags: ["nejma", "nejma 7", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/nejma 7.jpg",
+  sizes: [
+    { label: "10 мл", price: 444 },
+    { label: "12 мл", price: 555 },
+    { label: "15 мл", price: 669 },
+    { label: "20 мл", price: 891 },
+    { label: "25 мл", price: 1113 },
+    { label: "30 мл", price: 1335 },
+    { label: "50 мл", price: 2226 },
+    { label: "100 мл", price: 4455 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p64",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Tom Ford",
+  name: "Bitter Peach",
+  tags: ["tom ford", "bitter peach", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/tom ford bitter peach.jpg",
+  sizes: [
+    { label: "10 мл", price: 444 },
+    { label: "12 мл", price: 555 },
+    { label: "15 мл", price: 669 },
+    { label: "20 мл", price: 891 },
+    { label: "25 мл", price: 1113 },
+    { label: "30 мл", price: 1335 },
+    { label: "50 мл", price: 2226 },
+    { label: "100 мл", price: 4455 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p63",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Tom Ford",
+  name: "Vanilla Sex",
+  tags: ["tom ford", "vanilla", "vanilla sex", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/tom ford vanilla sex.jpg",
+  sizes: [
+    { label: "10 мл", price: 444 },
+    { label: "12 мл", price: 555 },
+    { label: "15 мл", price: 669 },
+    { label: "20 мл", price: 891 },
+    { label: "25 мл", price: 1113 },
+    { label: "30 мл", price: 1335 },
+    { label: "50 мл", price: 2226 },
+    { label: "100 мл", price: 4455 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p62",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Narciso Rodriguez",
+  name: "Pure Musc For Her",
+  tags: ["narciso rodriguez", "pure musc", "pure musc for her", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/narciso rodriguez pure musc for her.jpg",
+  sizes: [
+    { label: "10 мл", price: 612 },
+    { label: "12 мл", price: 765 },
+    { label: "15 мл", price: 921 },
+    { label: "20 мл", price: 1227 },
+    { label: "25 мл", price: 1533 },
+    { label: "30 мл", price: 1839 },
+    { label: "50 мл", price: 3066 },
+    { label: "100 мл", price: 6135 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p61",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Giorgio Armani",
+  name: "Acqua di Giò Parfum",
+  tags: ["giorgio armani", "acqua di gio", "acqua di gio parfum", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/giorgio armani acqua di gio parfum.jpg",
+  sizes: [
+    { label: "10 мл", price: 276 },
+    { label: "12 мл", price: 345 },
+    { label: "15 мл", price: 417 },
+    { label: "20 мл", price: 555 },
+    { label: "25 мл", price: 693 },
+    { label: "30 мл", price: 831 },
+    { label: "50 мл", price: 1386 },
+    { label: "100 мл", price: 2775 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p60",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Lanvin",
+  name: "Modern Princess",
+  tags: ["lanvin", "modern princess", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/lanvin modern princess.jpg",
+  sizes: [
+    { label: "10 мл", price: 444 },
+    { label: "12 мл", price: 555 },
+    { label: "15 мл", price: 669 },
+    { label: "20 мл", price: 891 },
+    { label: "25 мл", price: 1113 },
+    { label: "30 мл", price: 1335 },
+    { label: "50 мл", price: 2226 },
+    { label: "100 мл", price: 4455 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p59",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Byredo",
+  name: "Blanche",
+  tags: ["byredo", "blanche", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/byredo blanche.jpg",
+  sizes: [
+    { label: "10 мл", price: 372 },
+    { label: "12 мл", price: 465 },
+    { label: "15 мл", price: 561 },
+    { label: "20 мл", price: 747 },
+    { label: "25 мл", price: 933 },
+    { label: "30 мл", price: 1119 },
+    { label: "50 мл", price: 1866 },
+    { label: "100 мл", price: 3735 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p58",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Attar Collection",
+  name: "Hayati",
+  tags: ["attar collection", "hayati", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/attar collection hayati.jpg",
+  sizes: [
+    { label: "10 мл", price: 327 },
+    { label: "12 мл", price: 405 },
+    { label: "15 мл", price: 486 },
+    { label: "20 мл", price: 651 },
+    { label: "25 мл", price: 813 },
+    { label: "30 мл", price: 975 },
+    { label: "50 мл", price: 1626 },
+    { label: "100 мл", price: 3255 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p57",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Parfums de Marly",
+  name: "Delina",
+  tags: ["parfums de marly", "delina", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/parfums de marly delina.jpg",
+  sizes: [
+    { label: "10 мл", price: 384 },
+    { label: "12 мл", price: 480 },
+    { label: "15 мл", price: 579 },
+    { label: "20 мл", price: 771 },
+    { label: "25 мл", price: 963 },
+    { label: "30 мл", price: 1155 },
+    { label: "50 мл", price: 1926 },
+    { label: "100 мл", price: 3855 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p56",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Trussardi",
+  name: "My Land",
+  tags: ["trussardi", "my land", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/trussardi my land.jpg",
+  sizes: [
+    { label: "10 мл", price: 432 },
+    { label: "12 мл", price: 540 },
+    { label: "15 мл", price: 651 },
+    { label: "20 мл", price: 867 },
+    { label: "25 мл", price: 1083 },
+    { label: "30 мл", price: 1299 },
+    { label: "50 мл", price: 2166 },
+    { label: "100 мл", price: 4335 }
+  ],
+  sale: false,
+  featured: false
+},
+
+
+{
+  id: "p55",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Tiziana Terenzi",
+  name: "Cassiopea",
+  tags: ["tiziana terenzi", "cassiopea", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/tiziana terenzi cassiopea.jpg",
+  sizes: [
+    { label: "10 мл", price: 360 },
+    { label: "12 мл", price: 432 },
+    { label: "15 мл", price: 543 },
+    { label: "20 мл", price: 723 },
+    { label: "25 мл", price: 903 },
+    { label: "30 мл", price: 1083 },
+    { label: "50 мл", price: 1806 },
+    { label: "100 мл", price: 3615 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p54",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Lacoste",
+  name: "Pour Femme Timeless",
+  tags: ["lacoste", "pour femme timeless", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/lacoste pour femme timeless.jpg",
+  sizes: [
+    { label: "10 мл", price: 360 },
+    { label: "12 мл", price: 432 },
+    { label: "15 мл", price: 543 },
+    { label: "20 мл", price: 723 },
+    { label: "25 мл", price: 903 },
+    { label: "30 мл", price: 1083 },
+    { label: "50 мл", price: 1806 },
+    { label: "100 мл", price: 3615 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p53",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Narciso Rodriguez",
+  name: "For Her",
+  tags: ["narciso rodriguez", "for her", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/narciso rodriguez for her.jpg",
+  sizes: [
+    { label: "10 мл", price: 360 },
+    { label: "12 мл", price: 432 },
+    { label: "15 мл", price: 543 },
+    { label: "20 мл", price: 723 },
+    { label: "25 мл", price: 903 },
+    { label: "30 мл", price: 1083 },
+    { label: "50 мл", price: 1806 },
+    { label: "100 мл", price: 3615 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p52",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Lancome",
+  name: "Idole",
+  tags: ["lancome", "idole", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/lancome idole.jpg",
+  sizes: [
+    { label: "10 мл", price: 384 },
+    { label: "12 мл", price: 480 },
+    { label: "15 мл", price: 579 },
+    { label: "20 мл", price: 771 },
+    { label: "25 мл", price: 963 },
+    { label: "30 мл", price: 1155 },
+    { label: "50 мл", price: 1926 },
+    { label: "100 мл", price: 3855 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p51",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Marc Antoine Barrois",
+  name: "Ganymede",
+  tags: ["marc antoine barrois", "ganymede", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/marc antoine barrois ganymede.jpg",
+  sizes: [
+    { label: "10 мл", price: 1380 },
+    { label: "12 мл", price: 1725 },
+    { label: "15 мл", price: 2073 },
+    { label: "20 мл", price: 2763 },
+    { label: "25 мл", price: 3453 },
+    { label: "30 мл", price: 4143 },
+    { label: "50 мл", price: 6906 },
+    { label: "100 мл", price: 13815 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p50",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Kilian",
+  name: "Good Girl Gone Bad",
+  tags: ["kilian", "good girl gone bad", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/kilian good girl gone bad.jpg",
+  sizes: [
+    { label: "10 мл", price: 576 },
+    { label: "12 мл", price: 720 },
+    { label: "15 мл", price: 867 },
+    { label: "20 мл", price: 1155 },
+    { label: "25 мл", price: 1443 },
+    { label: "30 мл", price: 1731 },
+    { label: "50 мл", price: 3606 },
+    { label: "100 мл", price: 5775 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p49",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Thomas Kosmala",
+  name: "No 4 Apres",
+  tags: ["thomas kosmala", "no 4 apres", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/thomas kosmala no 4 apres.jpg",
+  sizes: [
+    { label: "10 мл", price: 540 },
+    { label: "12 мл", price: 675 },
+    { label: "15 мл", price: 813 },
+    { label: "20 мл", price: 1083 },
+    { label: "25 мл", price: 1353 },
+    { label: "30 мл", price: 1623 },
+    { label: "50 мл", price: 2706 },
+    { label: "100 мл", price: 5415 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p48",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Antonio Banderas",
+  name: "Blue Seduction",
+  tags: ["antonio banderas", "blue", "blue seduction", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/antonio banderas blue.jpg",
+  sizes: [
+    { label: "10 мл", price: 300 },
+    { label: "12 мл", price: 375 },
+    { label: "15 мл", price: 453 },
+    { label: "20 мл", price: 603 },
+    { label: "25 мл", price: 753 },
+    { label: "30 мл", price: 903 },
+    { label: "50 мл", price: 1506 },
+    { label: "100 мл", price: 3015 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p47",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Amouage",
+  name: "Guidance",
+  tags: ["amouage", "guidance", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/amouage guidance.jpg",
+  sizes: [
+    { label: "10 мл", price: 876 },
+    { label: "12 мл", price: 1095 },
+    { label: "15 мл", price: 1317 },
+    { label: "20 мл", price: 1755 },
+    { label: "25 мл", price: 2193 },
+    { label: "30 мл", price: 2631 },
+    { label: "50 мл", price: 4386 },
+    { label: "100 мл", price: 8775 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p46",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Maison Francis Kurkdjian",
+  name: "Baccarat Rouge 540",
+  tags: ["maison francis kurkdjian", "baccarat rouge 540", "baccarat", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/baccarat rouge 540.jpg",
+  sizes: [
+    { label: "10 мл", price: 648 },
+    { label: "12 мл", price: 810 },
+    { label: "15 мл", price: 975 },
+    { label: "20 мл", price: 1299 },
+    { label: "25 мл", price: 1623 },
+    { label: "30 мл", price: 1947 },
+    { label: "50 мл", price: 3246 },
+    { label: "100 мл", price: 6495 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p45",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Lacoste",
+  name: "Lacoste White",
+  tags: ["lacoste", "lacoste white", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/lacoste white.jpg",
+  sizes: [
+    { label: "10 мл", price: 288 },
+    { label: "12 мл", price: 360 },
+    { label: "15 мл", price: 435 },
+    { label: "20 мл", price: 579 },
+    { label: "25 мл", price: 723 },
+    { label: "30 мл", price: 867 },
+    { label: "50 мл", price: 1446 },
+    { label: "100 мл", price: 2895 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p44",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Kajal",
+  name: "Almaz",
+  tags: ["kajal", "almaz", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/kajal almaz.jpg",
+  sizes: [
+    { label: "10 мл", price: 504 },
+    { label: "12 мл", price: 630 },
+    { label: "15 мл", price: 759 },
+    { label: "20 мл", price: 1011 },
+    { label: "25 мл", price: 1263 },
+    { label: "30 мл", price: 1515 },
+    { label: "50 мл", price: 2526 },
+    { label: "100 мл", price: 5055 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p43",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Giorgio Armani",
+  name: "Acqua di Gio",
+  tags: ["giorgio armani", "acqua di gio", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/acqua di gio giorgio armani.jpg",
+  sizes: [
+    { label: "10 мл", price: 327 },
+    { label: "12 мл", price: 405 },
+    { label: "15 мл", price: 486 },
+    { label: "20 мл", price: 651 },
+    { label: "25 мл", price: 813 },
+    { label: "30 мл", price: 975 },
+    { label: "50 мл", price: 1626 },
+    { label: "100 мл", price: 3255 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p42",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Chanel",
+  name: "Chance Eau Fraîche",
+  tags: ["chanel", "chance", "chance fresh", "chance eau fraiche", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/chanel chance eau fraiche.jpg",
+  sizes: [
+    { label: "10 мл", price: 372 },
+    { label: "12 мл", price: 465 },
+    { label: "15 мл", price: 561 },
+    { label: "20 мл", price: 747 },
+    { label: "25 мл", price: 933 },
+    { label: "30 мл", price: 1119 },
+    { label: "50 мл", price: 1866 },
+    { label: "100 мл", price: 3735 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p41",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Versace",
+  name: "Eros",
+  tags: ["versace", "eros", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/versace eros.jpg",
+  sizes: [
+    { label: "10 мл", price: 288 },
+    { label: "12 мл", price: 360 },
+    { label: "15 мл", price: 435 },
+    { label: "20 мл", price: 579 },
+    { label: "25 мл", price: 723 },
+    { label: "30 мл", price: 867 },
+    { label: "50 мл", price: 1446 },
+    { label: "100 мл", price: 2895 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p40",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Yves Saint Laurent",
+  name: "Libre",
+  tags: ["yves saint laurent", "ysl", "libre", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/ysl libre.jpg",
+  sizes: [
+    { label: "10 мл", price: 384 },
+    { label: "12 мл", price: 480 },
+    { label: "15 мл", price: 579 },
+    { label: "20 мл", price: 771 },
+    { label: "25 мл", price: 963 },
+    { label: "30 мл", price: 1155 },
+    { label: "50 мл", price: 1926 },
+    { label: "100 мл", price: 3855 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p39",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Nasomatto",
+  name: "Black Afgano",
+  tags: ["nasomatto", "black afgano", "afgano", "unisex", "унисекс"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/nasomatto black afgano.jpg",
+  sizes: [
+    { label: "10 мл", price: 1164 },
+    { label: "12 мл", price: 1455 },
+    { label: "15 мл", price: 1749 },
+    { label: "20 мл", price: 2331 },
+    { label: "25 мл", price: 2913 },
+    { label: "30 мл", price: 3495 },
+    { label: "50 мл", price: 5826 },
+    { label: "100 мл", price: 11655 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p38",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Chanel",
+  name: "Platinum Égoïste",
+  tags: ["chanel", "platinum egoiste", "egoiste", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/chanel platinum egoiste.jpg",
+  sizes: [
+    { label: "10 мл", price: 264 },
+    { label: "12 мл", price: 330 },
+    { label: "15 мл", price: 396 },
+    { label: "20 мл", price: 531 },
+    { label: "25 мл", price: 663 },
+    { label: "30 мл", price: 795 },
+    { label: "50 мл", price: 1326 },
+    { label: "100 мл", price: 2655 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p37",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Chanel",
+  name: "Bleu de Chanel",
+  tags: ["chanel", "bleu de chanel", "blue de chanel", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/bleu de chanel.jpg",
+  sizes: [
+    { label: "10 мл", price: 327 },
+    { label: "12 мл", price: 405 },
+    { label: "15 мл", price: 486 },
+    { label: "20 мл", price: 651 },
+    { label: "25 мл", price: 813 },
+    { label: "30 мл", price: 975 },
+    { label: "50 мл", price: 1626 },
+    { label: "100 мл", price: 3255 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p36",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Yves Rocher",
+  name: "Comme une Evidence",
+  tags: ["yves rocher", "comme une evidence", "evidence", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/yves rocher comme une evidence.jpg",
+  sizes: [
+    { label: "10 мл", price: 327 },
+    { label: "12 мл", price: 405 },
+    { label: "15 мл", price: 486 },
+    { label: "20 мл", price: 651 },
+    { label: "25 мл", price: 813 },
+    { label: "30 мл", price: 975 },
+    { label: "50 мл", price: 1626 },
+    { label: "100 мл", price: 3255 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p35",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Chanel",
+  name: "Coco Mademoiselle",
+  tags: ["chanel", "coco mademoiselle", "mademoiselle", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/chanel coco mademoiselle.jpg",
+  sizes: [
+    { label: "10 мл", price: 312 },
+    { label: "12 мл", price: 390 },
+    { label: "15 мл", price: 471 },
+    { label: "20 мл", price: 627 },
+    { label: "25 мл", price: 783 },
+    { label: "30 мл", price: 939 },
+    { label: "50 мл", price: 1566 },
+    { label: "100 мл", price: 3135 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p34",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Dolce&Gabbana",
+  name: "Anthology L'Imperatrice 3",
+  tags: ["dolce&gabbana", "d&g", "l'imperatrice", "l'imperatrice 3", "anthology", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/dg limperatrice 3.jpg",
+  sizes: [
+    { label: "10 мл", price: 327 },
+    { label: "12 мл", price: 405 },
+    { label: "15 мл", price: 486 },
+    { label: "20 мл", price: 651 },
+    { label: "25 мл", price: 813 },
+    { label: "30 мл", price: 975 },
+    { label: "50 мл", price: 1626 },
+    { label: "100 мл", price: 3255 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+    id:"p33",
     type:"perfume",
-    category:"на_разлив",
-    marka: "Lanvin",
-    name:"Lanvin Marry me",
-    tags:["lanvin","marry me","woman","женский"],
-    description:"парфюмерия на разлив .",
-    image:"images/perfumes/lanvin marry me.jpg",
-    sizes:[{label:"10 мл",price:312}, {label:"12 мл",price:374}, {label:"15 мл",price:468}, {label:"20 мл",price:624}, {label:"25 мл",price:780}, {label:"30 мл",price:936}, {label:"50 мл",price:1560}, {label:"100 мл",price:3120}],
+    category:"original",
+    marka: "Chanel",
+    name:"Allure Homme Sport Chanel",
+    tags:["original","мужской"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/allure homme sport chanel.jpg",
+    sizes:[{label:"10 мл",price:2710}],
     sale:false,
     featured:true
   },
 
   {
-    id: "p2",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Dior",
-    name: "J'adore Dior",
-    tags: ["dior", "jadore", "j'adore", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/jadore dior.jpg",
-    sizes: [
-      { label: "10 мл", price: 276 },
-      { label: "12 мл", price: 345 },
-      { label: "15 мл", price: 417 },
-      { label: "20 мл", price: 555 },
-      { label: "25 мл", price: 693 },
-      { label: "30 мл", price: 831 },
-      { label: "50 мл", price: 1386 },
-      { label: "100 мл", price: 2775 }
-    ],
-    sale: false,
-    featured: true
+    id:"p32",
+    type:"perfume",
+    category:"original",
+    marka: "Dolce Gabbana",
+    name:"Dolce Gabbana Lily",
+    tags:["original","женский"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/dolce gabbana lily.jpg",
+    sizes:[{label:"10 мл",price:1538}, {label:"20 мл",price:2976}, {label:"30 мл",price:4314}],
+    sale:false,
+    featured:true
   },
+
   {
-    id: "p3",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Dolce & Gabbana",
-    name: "Dolce & Gabbana Light Blue",
-    tags: ["dolce gabbana", "d&g", "light blue", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/dolce gabbana light blue.jpg",
-    sizes: [
-      { label: "10 мл", price: 288 },
-      { label: "12 мл", price: 360 },
-      { label: "15 мл", price: 435 },
-      { label: "20 мл", price: 579 },
-      { label: "25 мл", price: 723 },
-      { label: "30 мл", price: 867 },
-      { label: "50 мл", price: 1446 },
-      { label: "100 мл", price: 2895 }
-    ],
-    sale: false,
-    featured: true
+    id:"p31",
+    type:"perfume",
+    category:"original",
+    marka: "Giorgio Armani",
+    name:"Acqua di Gio Giorgio Armani",
+    tags:["original","мужской"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/acqua di gio giorgio armani.jpg",
+    sizes:[{label:"10 мл",price:1231}, {label:"20 мл",price:2362}, {label:"30 мл",price:4093}],
+    sale:false,
+    featured:true
   },
-  {
-    id: "p4",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Paco Rabanne",
-    name: "Invictus Paco Rabanne",
-    tags: ["paco rabanne", "invictus", "man", "мужской"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/invictus paco rabanne.jpg",
-    sizes: [
-      { label: "10 мл", price: 389 },
-      { label: "12 мл", price: 486 },
-      { label: "15 мл", price: 587 },
-      { label: "20 мл", price: 781 },
-      { label: "25 мл", price: 976 },
-      { label: "30 мл", price: 1170 },
-      { label: "50 мл", price: 1951 },
-      { label: "100 мл", price: 3906 }
-    ],
-    sale: false,
-    featured: true
+
+   {
+    id:"p30",
+    type:"perfume",
+    category:"original",
+    marka: "ZarkoPerfume",
+    name:"Sending love Zarkoperfume",
+    tags:["original","унисекс"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/zarkoperfume sending love.jpg",
+    sizes:[{label:"10 мл",price:1594}],
+    sale:false,
+    featured:true
   },
+
   {
-    id: "p5",
+    id: "p29",
     type: "perfume",
     category: "на_разлив",
-    marka: "Versace",
-    name: "Versace Eau Fraiche",
-    tags: ["versace", "eau fraiche", "fresh", "man", "мужской"],
+    marka: "Zarkoperfume",
+    name: "Pink Molecule 090.09",
+    tags: ["zarkoperfume", "pink molecule", "090.09", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/versace eau fraiche.jpg",
-    sizes: [
-      { label: "10 мл", price: 360 },
-      { label: "12 мл", price: 432 },
-      { label: "15 мл", price: 543 },
-      { label: "20 мл", price: 723 },
-      { label: "25 мл", price: 903 },
-      { label: "30 мл", price: 1083 },
-      { label: "50 мл", price: 1806 },
-      { label: "100 мл", price: 3615 }
-    ],
-    sale: false,
-    featured: true
-  },
-  {
-    id: "p6",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Essential Parfums",
-    name: "Bois Impérial Essential Parfums",
-    tags: ["essential parfums", "bois imperial", "unisex", "унисекс"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/bois imperial essential parfums.jpg",
+    image: "images/perfumes/pink molecule 090.09.jpg",
     sizes: [
       { label: "10 мл", price: 663 },
       { label: "12 мл", price: 825 },
@@ -127,19 +910,136 @@ const PRODUCTS = [
     sale: false,
     featured: true
   },
+
+
   {
-    id: "p7",
+    id: "p28",
     type: "perfume",
     category: "на_разлив",
-    marka: "Chanel",
-    name: "Allure Homme Sport Chanel",
-    tags: ["chanel", "allure homme sport", "man", "мужской"],
+    marka: "Byredo",
+    name: "Bal d'Afrique Byredo",
+    tags: ["byredo", "bal d'afrique", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/allure homme sport chanel.jpg",
+    image: "images/perfumes/bal d afrique byredo.jpg",
+    sizes: [
+      { label: "10 мл", price: 480 },
+      { label: "12 мл", price: 600 },
+      { label: "15 мл", price: 723 },
+      { label: "20 мл", price: 963 },
+      { label: "25 мл", price: 1203 },
+      { label: "30 мл", price: 1443 },
+      { label: "50 мл", price: 2406 },
+      { label: "100 мл", price: 4815 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p27",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Guerlain",
+    name: "Aqua Allegoria Mandarine Basilic",
+    tags: ["guerlain", "aqua allegoria", "mandarine basilic", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/aqua allegoria mandarine basilic.jpg",
+    sizes: [
+      { label: "10 мл", price: 480 },
+      { label: "12 мл", price: 720 },
+      { label: "15 мл", price: 867 },
+      { label: "20 мл", price: 1155 },
+      { label: "25 мл", price: 1443 },
+      { label: "30 мл", price: 1731 },
+      { label: "50 мл", price: 2406 },
+      { label: "100 мл", price: 5775 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p26",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Kilian",
+    name: "Angels' Share By Kilian",
+    tags: ["kilian", "angels share", "unisex", "унисекс"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/angels share kilian.jpg",
+    sizes: [
+      { label: "10 мл", price: 480 },
+      { label: "12 мл", price: 720 },
+      { label: "15 мл", price: 867 },
+      { label: "20 мл", price: 1155 },
+      { label: "25 мл", price: 1443 },
+      { label: "30 мл", price: 1731 },
+      { label: "50 мл", price: 2406 },
+      { label: "100 мл", price: 5775 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p25",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Creed",
+    name: "Creed Aventus",
+    tags: ["creed", "aventus", "man", "мужской"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/creed aventus.jpg",
+    sizes: [
+      { label: "10 мл", price: 948 },
+      { label: "12 мл", price: 1185 },
+      { label: "15 мл", price: 1475 },
+      { label: "20 мл", price: 1899 },
+      { label: "25 мл", price: 2373 },
+      { label: "30 мл", price: 2847 },
+      { label: "50 мл", price: 4746 },
+      { label: "100 мл", price: 9495 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p24",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Yves Saint Laurent",
+    name: "Black Opium",
+    tags: ["ysl", "black opium", "opium black", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/black opium.jpg",
+    sizes: [
+      { label: "10 мл", price: 327 },
+      { label: "12 мл", price: 405 },
+      { label: "15 мл", price: 486 },
+      { label: "20 мл", price: 651 },
+      { label: "25 мл", price: 813 },
+      { label: "30 мл", price: 975 },
+      { label: "50 мл", price: 1626 },
+      { label: "100 мл", price: 3255 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p23",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Victoria's Secret",
+    name: "Victoria's Secret Bombshell",
+    tags: ["victorias secret", "bombshell", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/victorias secret bombshell.jpg",
     sizes: [
       { label: "10 мл", price: 264 },
       { label: "12 мл", price: 330 },
-      { label: "15 мл", price: 396 },
+      { label: "15 мл", price: 399 },
       { label: "20 мл", price: 531 },
       { label: "25 мл", price: 663 },
       { label: "30 мл", price: 795 },
@@ -150,139 +1050,199 @@ const PRODUCTS = [
     featured: true
   },
 
-  // =====================================================
-  // ZEN SHISEIDO
-  // =====================================================
   {
-    id: "p8",
+    id: "p22",
     type: "perfume",
     category: "на_разлив",
-    marka: "Shiseido",
-    name: "Zen Shiseido",
-    tags: ["shiseido", "zen shiseido", "zen", "woman", "женский"],
-    description: "парфюмерия на разлив.",
-    image: "images/perfumes/zen shiseido.jpg",
+    marka: "Tiziana Terenzi",
+    name: "Tiziana Terenzi Kirke",
+    tags: ["tiziana terenzi", "kirke", "unisex", "унисекс"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/tiziana terenzi kirke.jpg",
     sizes: [
-      {label: "10 мл", price: 312},
-      {label: "12 мл", price: 390},
-      {label: "15 мл", price: 471},
-      {label: "20 мл", price: 627},
-      {label: "25 мл", price: 783},
-      {label: "30 мл", price: 939},
-      {label: "50 мл", price: 1566},
-      {label: "100 мл", price: 3135}
+      { label: "10 мл", price: 912 },
+      { label: "12 мл", price: 1140 },
+      { label: "15 мл", price: 1371 },
+      { label: "20 мл", price: 1827 },
+      { label: "25 мл", price: 2283 },
+      { label: "30 мл", price: 2739 },
+      { label: "50 мл", price: 4566 },
+      { label: "100 мл", price: 9135 }
     ],
     sale: false,
     featured: true
   },
 
-  // =====================================================
-  // VERSACE VERSENSE
-  // =====================================================
+    {
+    id: "p21",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Bvlgari",
+    name: "Bvlgari Tygar",
+    tags: ["bvlgari", "tygar", "le gemme", "man", "мужской"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/bvlgari tygar.jpg",
+    sizes: [
+      { label: "10 мл", price: 1332 },
+      { label: "12 мл", price: 1665 },
+      { label: "15 мл", price: 2001 },
+      { label: "20 мл", price: 2667 },
+      { label: "25 мл", price: 3333 },
+      { label: "30 мл", price: 3999 },
+      { label: "50 мл", price: 6666 },
+      { label: "100 мл", price: 13335 }
+    ],
+    sale: false,
+    featured: true
+  },
+
   {
-    id: "p9",
+    id:"p20",
+    type:"perfume",
+    category:"original",
+    marka: "Dolce Gabbana",
+    name:"Dolce Gabbana Light Blue",
+    tags:["original","женский"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/dolce gabbana light blue.jpg",
+    sizes:[{label:"10 мл",price:2876}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id: "p19",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Women's Secret",
+    name: "Women's Secret Candy",
+    tags: ["womens secret", "candy", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/womens secret candy.jpg",
+    sizes: [
+      { label: "10 мл", price: 264 },
+      { label: "12 мл", price: 330 },
+      { label: "15 мл", price: 399 },
+      { label: "20 мл", price: 531 },
+      { label: "25 мл", price: 663 },
+      { label: "30 мл", price: 795 },
+      { label: "50 мл", price: 1326 },
+      { label: "100 мл", price: 2655 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p18",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Dior",
+    name: "Sauvage Deluxe",
+    tags: ["dior", "sauvage", "man", "мужской"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/sauvage deluxe.jpg",
+    sizes: [
+      { label: "10 мл", price: 612 },
+      { label: "12 мл", price: 765 },
+      { label: "15 мл", price: 921 },
+      { label: "20 мл", price: 1227 },
+      { label: "25 мл", price: 1533 },
+      { label: "30 мл", price: 1839 },
+      { label: "50 мл", price: 3066 },
+      { label: "100 мл", price: 6135 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p17",
     type: "perfume",
     category: "на_разлив",
     marka: "Versace",
-    name: "Versace Versense",
-    tags: ["versace", "versense", "versace versense", "woman", "женский"],
-    description: "парфюмерия на разлив.",
-    image: "images/perfumes/versace versense.jpg",
+    name: "Versace Bright Crystal",
+    tags: ["versace", "bright crystal", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/versace bright crystal.jpg",
     sizes: [
-      {label: "10 мл", price: 327},
-      {label: "12 мл", price: 405},
-      {label: "15 мл", price: 486},
-      {label: "20 мл", price: 651},
-      {label: "25 мл", price: 813},
-      {label: "30 мл", price: 975},
-      {label: "50 мл", price: 1626},
-      {label: "100 мл", price: 3255}
-    ],
-    sale: false,
-    featured: true
-  },
-
-  // =====================================================
-  // CHANEL CHANCE
-  // =====================================================
-  {
-    id: "p10",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Chanel",
-    name: "Chanel Chance",
-    tags: ["chanel", "chance", "chanel chance", "woman", "женский"],
-    description: "парфюмерия на разлив.",
-    image: "images/perfumes/chanel chance.jpg",
-    sizes: [
-      {label: "10 мл", price: 288},
-      {label: "12 мл", price: 360},
-      {label: "15 мл", price: 453},
-      {label: "20 мл", price: 603},
-      {label: "25 мл", price: 753},
-      {label: "30 мл", price: 903},
-      {label: "50 мл", price: 1506},
-      {label: "100 мл", price: 3015}
-    ],
-    sale: false,
-    featured: true
-  },
-
-   {
-    id: "p11",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Jo Malone",
-    name: "Jo Malone Wood Sage & Sea Salt",
-    tags: [
-      "jo malone",
-      "wood sage",
-      "sea salt",
-      "jo malone wood sage sea salt",
-      "unisex",
-      "унисекс"
-    ],
-    description: "парфюмерия на разлив.",
-    image: "/images/perfumes/jo malone wood sage sea salt.jpg",
-    sizes: [
-      {label: "10 мл", price: 411},
-      {label: "12 мл", price: 510},
-      {label: "15 мл", price: 615},
-      {label: "20 мл", price: 819},
-      {label: "25 мл", price: 1023},
-      {label: "30 мл", price: 1227},
-      {label: "50 мл", price: 2046},
-      {label: "100 мл", price: 4095}
+      { label: "10 мл", price: 327 },
+      { label: "12 мл", price: 405 },
+      { label: "15 мл", price: 486 },
+      { label: "20 мл", price: 651 },
+      { label: "25 мл", price: 813 },
+      { label: "30 мл", price: 975 },
+      { label: "50 мл", price: 1626 },
+      { label: "100 мл", price: 3255 }
     ],
     sale: false,
     featured: true
   },
 
   {
-    id: "p12",
+    id: "p16",
     type: "perfume",
     category: "на_разлив",
-    marka: "Xerjoff",
-    name: "Xerjoff Naxos 1861",
-    tags: [
-      "xerjoff",
-      "naxos",
-      "xerjoff naxos",
-      "naxos 1861",
-      "unisex",
-      "унисекс"
-    ],
-    description: "парфюмерия на разлив.",
-    image: "/images/perfumes/xerjoff naxos 1861.jpg",
+    marka: "Hugo Boss",
+    name: "Boss Ma Vie",
+    tags: ["hugo boss", "boss ma vie", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/boss ma vie.jpg",
     sizes: [
-      {label: "10 мл", price: 528},
-      {label: "12 мл", price: 660},
-      {label: "15 мл", price: 795},
-      {label: "20 мл", price: 1059},
-      {label: "25 мл", price: 1323},
-      {label: "30 мл", price: 1587},
-      {label: "50 мл", price: 2646},
-      {label: "100 мл", price: 5295}
+      { label: "10 мл", price: 312 },
+      { label: "12 мл", price: 390 },
+      { label: "15 мл", price: 471 },
+      { label: "20 мл", price: 627 },
+      { label: "25 мл", price: 783 },
+      { label: "30 мл", price: 939 },
+      { label: "50 мл", price: 1566 },
+      { label: "100 мл", price: 3135 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  {
+    id: "p15",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Kenzo",
+    name: "L'Eau Par Kenzo",
+    tags: ["kenzo", "par kenzo", "l'eau par kenzo", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/leau par kenzo.jpg",
+    sizes: [
+      { label: "10 мл", price: 276 },
+      { label: "12 мл", price: 345 },
+      { label: "15 мл", price: 417 },
+      { label: "20 мл", price: 555 },
+      { label: "25 мл", price: 693 },
+      { label: "30 мл", price: 831 },
+      { label: "50 мл", price: 1386 },
+      { label: "100 мл", price: 2775 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+    {
+    id: "p14",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Escentric Molecules",
+    name: "Molecule 02 Deluxe",
+    tags: ["molecule 02", "escentric molecules", "unisex", "унисекс"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/molecule 02 deluxe.jpg",
+    sizes: [
+      { label: "10 мл", price: 1332 },
+      { label: "12 мл", price: 1665 },
+      { label: "15 мл", price: 2001 },
+      { label: "20 мл", price: 2667 },
+      { label: "25 мл", price: 3333 },
+      { label: "30 мл", price: 3999 },
+      { label: "50 мл", price: 6666 },
+      { label: "100 мл", price: 13335 }
     ],
     sale: false,
     featured: true
@@ -320,128 +1280,157 @@ const PRODUCTS = [
   },
 
   {
-    id: "p14",
+    id: "p12",
     type: "perfume",
     category: "на_разлив",
-    marka: "Escentric Molecules",
-    name: "Molecule 02 Deluxe",
-    tags: ["molecule 02", "escentric molecules", "unisex", "унисекс"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/molecule 02 deluxe.jpg",
+    marka: "Xerjoff",
+    name: "Xerjoff Naxos 1861",
+    tags: [
+      "xerjoff",
+      "naxos",
+      "xerjoff naxos",
+      "naxos 1861",
+      "unisex",
+      "унисекс"
+    ],
+    description: "парфюмерия на разлив.",
+    image: "/images/perfumes/xerjoff naxos 1861.jpg",
     sizes: [
-      { label: "10 мл", price: 1332 },
-      { label: "12 мл", price: 1665 },
-      { label: "15 мл", price: 2001 },
-      { label: "20 мл", price: 2667 },
-      { label: "25 мл", price: 3333 },
-      { label: "30 мл", price: 3999 },
-      { label: "50 мл", price: 6666 },
-      { label: "100 мл", price: 13335 }
+      {label: "10 мл", price: 528},
+      {label: "12 мл", price: 660},
+      {label: "15 мл", price: 795},
+      {label: "20 мл", price: 1059},
+      {label: "25 мл", price: 1323},
+      {label: "30 мл", price: 1587},
+      {label: "50 мл", price: 2646},
+      {label: "100 мл", price: 5295}
     ],
     sale: false,
     featured: true
   },
-  {
-    id: "p15",
+
+
+     {
+    id: "p11",
     type: "perfume",
     category: "на_разлив",
-    marka: "Kenzo",
-    name: "L'Eau Par Kenzo",
-    tags: ["kenzo", "par kenzo", "l'eau par kenzo", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/leau par kenzo.jpg",
+    marka: "Jo Malone",
+    name: "Jo Malone Wood Sage & Sea Salt",
+    tags: [
+      "jo malone",
+      "wood sage",
+      "sea salt",
+      "jo malone wood sage sea salt",
+      "unisex",
+      "унисекс"
+    ],
+    description: "парфюмерия на разлив.",
+    image: "/images/perfumes/jo malone wood sage sea salt.jpg",
     sizes: [
-      { label: "10 мл", price: 276 },
-      { label: "12 мл", price: 345 },
-      { label: "15 мл", price: 417 },
-      { label: "20 мл", price: 555 },
-      { label: "25 мл", price: 693 },
-      { label: "30 мл", price: 831 },
-      { label: "50 мл", price: 1386 },
-      { label: "100 мл", price: 2775 }
+      {label: "10 мл", price: 411},
+      {label: "12 мл", price: 510},
+      {label: "15 мл", price: 615},
+      {label: "20 мл", price: 819},
+      {label: "25 мл", price: 1023},
+      {label: "30 мл", price: 1227},
+      {label: "50 мл", price: 2046},
+      {label: "100 мл", price: 4095}
     ],
     sale: false,
     featured: true
   },
+
+    // =====================================================
+  // CHANEL CHANCE
+  // =====================================================
   {
-    id: "p16",
+    id: "p10",
     type: "perfume",
     category: "на_разлив",
-    marka: "Hugo Boss",
-    name: "Boss Ma Vie",
-    tags: ["hugo boss", "boss ma vie", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/boss ma vie.jpg",
+    marka: "Chanel",
+    name: "Chanel Chance",
+    tags: ["chanel", "chance", "chanel chance", "woman", "женский"],
+    description: "парфюмерия на разлив.",
+    image: "images/perfumes/chanel chance.jpg",
     sizes: [
-      { label: "10 мл", price: 312 },
-      { label: "12 мл", price: 390 },
-      { label: "15 мл", price: 471 },
-      { label: "20 мл", price: 627 },
-      { label: "25 мл", price: 783 },
-      { label: "30 мл", price: 939 },
-      { label: "50 мл", price: 1566 },
-      { label: "100 мл", price: 3135 }
+      {label: "10 мл", price: 288},
+      {label: "12 мл", price: 360},
+      {label: "15 мл", price: 453},
+      {label: "20 мл", price: 603},
+      {label: "25 мл", price: 753},
+      {label: "30 мл", price: 903},
+      {label: "50 мл", price: 1506},
+      {label: "100 мл", price: 3015}
     ],
     sale: false,
     featured: true
   },
+
+  // =====================================================
+  // VERSACE VERSENSE
+  // =====================================================
   {
-    id: "p17",
+    id: "p9",
     type: "perfume",
     category: "на_разлив",
     marka: "Versace",
-    name: "Versace Bright Crystal",
-    tags: ["versace", "bright crystal", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/versace bright crystal.jpg",
+    name: "Versace Versense",
+    tags: ["versace", "versense", "versace versense", "woman", "женский"],
+    description: "парфюмерия на разлив.",
+    image: "images/perfumes/versace versense.jpg",
     sizes: [
-      { label: "10 мл", price: 327 },
-      { label: "12 мл", price: 405 },
-      { label: "15 мл", price: 486 },
-      { label: "20 мл", price: 651 },
-      { label: "25 мл", price: 813 },
-      { label: "30 мл", price: 975 },
-      { label: "50 мл", price: 1626 },
-      { label: "100 мл", price: 3255 }
+      {label: "10 мл", price: 327},
+      {label: "12 мл", price: 405},
+      {label: "15 мл", price: 486},
+      {label: "20 мл", price: 651},
+      {label: "25 мл", price: 813},
+      {label: "30 мл", price: 975},
+      {label: "50 мл", price: 1626},
+      {label: "100 мл", price: 3255}
     ],
     sale: false,
     featured: true
   },
+
+  // =====================================================
+  // ZEN SHISEIDO
+  // =====================================================
   {
-    id: "p18",
+    id: "p8",
     type: "perfume",
     category: "на_разлив",
-    marka: "Dior",
-    name: "Sauvage Deluxe",
-    tags: ["dior", "sauvage", "man", "мужской"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/sauvage deluxe.jpg",
+    marka: "Shiseido",
+    name: "Zen Shiseido",
+    tags: ["shiseido", "zen shiseido", "zen", "woman", "женский"],
+    description: "парфюмерия на разлив.",
+    image: "images/perfumes/zen shiseido.jpg",
     sizes: [
-      { label: "10 мл", price: 612 },
-      { label: "12 мл", price: 765 },
-      { label: "15 мл", price: 921 },
-      { label: "20 мл", price: 1227 },
-      { label: "25 мл", price: 1533 },
-      { label: "30 мл", price: 1839 },
-      { label: "50 мл", price: 3066 },
-      { label: "100 мл", price: 6135 }
+      {label: "10 мл", price: 312},
+      {label: "12 мл", price: 390},
+      {label: "15 мл", price: 471},
+      {label: "20 мл", price: 627},
+      {label: "25 мл", price: 783},
+      {label: "30 мл", price: 939},
+      {label: "50 мл", price: 1566},
+      {label: "100 мл", price: 3135}
     ],
     sale: false,
     featured: true
   },
+
   {
-    id: "p19",
+    id: "p7",
     type: "perfume",
     category: "на_разлив",
-    marka: "Women's Secret",
-    name: "Women's Secret Candy",
-    tags: ["womens secret", "candy", "woman", "женский"],
+    marka: "Chanel",
+    name: "Allure Homme Sport Chanel",
+    tags: ["chanel", "allure homme sport", "man", "мужской"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/womens secret candy.jpg",
+    image: "images/perfumes/allure homme sport chanel.jpg",
     sizes: [
       { label: "10 мл", price: 264 },
       { label: "12 мл", price: 330 },
-      { label: "15 мл", price: 399 },
+      { label: "15 мл", price: 396 },
       { label: "20 мл", price: 531 },
       { label: "25 мл", price: 663 },
       { label: "30 мл", price: 795 },
@@ -453,206 +1442,14 @@ const PRODUCTS = [
   },
 
   {
-    id:"p20",
-    type:"perfume",
-    category:"original",
-    marka: "Dolce Gabbana",
-    name:"Dolce Gabbana Light Blue",
-    tags:["original","женский"],
-    description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/dolce gabbana light blue.jpg",
-    sizes:[{label:"10 мл",price:2876}],
-    sale:false,
-    featured:true
-  },
-
-  {
-    id: "p21",
+    id: "p6",
     type: "perfume",
     category: "на_разлив",
-    marka: "Bvlgari",
-    name: "Bvlgari Tygar",
-    tags: ["bvlgari", "tygar", "le gemme", "man", "мужской"],
+    marka: "Essential Parfums",
+    name: "Bois Impérial Essential Parfums",
+    tags: ["essential parfums", "bois imperial", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/bvlgari tygar.jpg",
-    sizes: [
-      { label: "10 мл", price: 1332 },
-      { label: "12 мл", price: 1665 },
-      { label: "15 мл", price: 2001 },
-      { label: "20 мл", price: 2667 },
-      { label: "25 мл", price: 3333 },
-      { label: "30 мл", price: 3999 },
-      { label: "50 мл", price: 6666 },
-      { label: "100 мл", price: 13335 }
-    ],
-    sale: false,
-    featured: true
-  },
-  {
-    id: "p22",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Tiziana Terenzi",
-    name: "Tiziana Terenzi Kirke",
-    tags: ["tiziana terenzi", "kirke", "unisex", "унисекс"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/tiziana terenzi kirke.jpg",
-    sizes: [
-      { label: "10 мл", price: 912 },
-      { label: "12 мл", price: 1140 },
-      { label: "15 мл", price: 1371 },
-      { label: "20 мл", price: 1827 },
-      { label: "25 мл", price: 2283 },
-      { label: "30 мл", price: 2739 },
-      { label: "50 мл", price: 4566 },
-      { label: "100 мл", price: 9135 }
-    ],
-    sale: false,
-    featured: true
-  },
-  {
-    id: "p23",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Victoria's Secret",
-    name: "Victoria's Secret Bombshell",
-    tags: ["victorias secret", "bombshell", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/victorias secret bombshell.jpg",
-    sizes: [
-      { label: "10 мл", price: 264 },
-      { label: "12 мл", price: 330 },
-      { label: "15 мл", price: 399 },
-      { label: "20 мл", price: 531 },
-      { label: "25 мл", price: 663 },
-      { label: "30 мл", price: 795 },
-      { label: "50 мл", price: 1326 },
-      { label: "100 мл", price: 2655 }
-    ],
-    sale: false,
-    featured: true
-  },
-
-  {
-    id: "p24",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Yves Saint Laurent",
-    name: "Black Opium",
-    tags: ["ysl", "black opium", "opium black", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/black opium.jpg",
-    sizes: [
-      { label: "10 мл", price: 327 },
-      { label: "12 мл", price: 405 },
-      { label: "15 мл", price: 486 },
-      { label: "20 мл", price: 651 },
-      { label: "25 мл", price: 813 },
-      { label: "30 мл", price: 975 },
-      { label: "50 мл", price: 1626 },
-      { label: "100 мл", price: 3255 }
-    ],
-    sale: false,
-    featured: true
-  },
-  {
-    id: "p25",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Creed",
-    name: "Creed Aventus",
-    tags: ["creed", "aventus", "man", "мужской"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/creed aventus.jpg",
-    sizes: [
-      { label: "10 мл", price: 948 },
-      { label: "12 мл", price: 1185 },
-      { label: "15 мл", price: 1475 },
-      { label: "20 мл", price: 1899 },
-      { label: "25 мл", price: 2373 },
-      { label: "30 мл", price: 2847 },
-      { label: "50 мл", price: 4746 },
-      { label: "100 мл", price: 9495 }
-    ],
-    sale: false,
-    featured: true
-  },
-  {
-    id: "p26",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Kilian",
-    name: "Angels' Share By Kilian",
-    tags: ["kilian", "angels share", "unisex", "унисекс"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/angels share kilian.jpg",
-    sizes: [
-      { label: "10 мл", price: 480 },
-      { label: "12 мл", price: 720 },
-      { label: "15 мл", price: 867 },
-      { label: "20 мл", price: 1155 },
-      { label: "25 мл", price: 1443 },
-      { label: "30 мл", price: 1731 },
-      { label: "50 мл", price: 2406 },
-      { label: "100 мл", price: 5775 }
-    ],
-    sale: false,
-    featured: true
-  },
-  
-  {
-    id: "p27",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Guerlain",
-    name: "Aqua Allegoria Mandarine Basilic",
-    tags: ["guerlain", "aqua allegoria", "mandarine basilic", "woman", "женский"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/aqua allegoria mandarine basilic.jpg",
-    sizes: [
-      { label: "10 мл", price: 480 },
-      { label: "12 мл", price: 720 },
-      { label: "15 мл", price: 867 },
-      { label: "20 мл", price: 1155 },
-      { label: "25 мл", price: 1443 },
-      { label: "30 мл", price: 1731 },
-      { label: "50 мл", price: 2406 },
-      { label: "100 мл", price: 5775 }
-    ],
-    sale: false,
-    featured: true
-  },
-  {
-    id: "p28",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Byredo",
-    name: "Bal d'Afrique Byredo",
-    tags: ["byredo", "bal d'afrique", "unisex", "унисекс"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/bal d afrique byredo.jpg",
-    sizes: [
-      { label: "10 мл", price: 480 },
-      { label: "12 мл", price: 600 },
-      { label: "15 мл", price: 723 },
-      { label: "20 мл", price: 963 },
-      { label: "25 мл", price: 1203 },
-      { label: "30 мл", price: 1443 },
-      { label: "50 мл", price: 2406 },
-      { label: "100 мл", price: 4815 }
-    ],
-    sale: false,
-    featured: true
-  },
-  {
-    id: "p29",
-    type: "perfume",
-    category: "на_разлив",
-    marka: "Zarkoperfume",
-    name: "Pink Molecule 090.09",
-    tags: ["zarkoperfume", "pink molecule", "090.09", "unisex", "унисекс"],
-    description: "парфюмерия на разлив .",
-    image: "images/perfumes/pink molecule 090.09.jpg",
+    image: "images/perfumes/bois imperial essential parfums.jpg",
     sizes: [
       { label: "10 мл", price: 663 },
       { label: "12 мл", price: 825 },
@@ -667,664 +1464,127 @@ const PRODUCTS = [
     featured: true
   },
 
-   {
-    id:"p30",
+
+  {
+    id: "p5",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Versace",
+    name: "Versace Eau Fraiche",
+    tags: ["versace", "eau fraiche", "fresh", "man", "мужской"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/versace eau fraiche.jpg",
+    sizes: [
+      { label: "10 мл", price: 360 },
+      { label: "12 мл", price: 432 },
+      { label: "15 мл", price: 543 },
+      { label: "20 мл", price: 723 },
+      { label: "25 мл", price: 903 },
+      { label: "30 мл", price: 1083 },
+      { label: "50 мл", price: 1806 },
+      { label: "100 мл", price: 3615 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+    {
+    id: "p4",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Paco Rabanne",
+    name: "Invictus Paco Rabanne",
+    tags: ["paco rabanne", "invictus", "man", "мужской"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/invictus paco rabanne.jpg",
+    sizes: [
+      { label: "10 мл", price: 389 },
+      { label: "12 мл", price: 486 },
+      { label: "15 мл", price: 587 },
+      { label: "20 мл", price: 781 },
+      { label: "25 мл", price: 976 },
+      { label: "30 мл", price: 1170 },
+      { label: "50 мл", price: 1951 },
+      { label: "100 мл", price: 3906 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+    {
+    id: "p3",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Dolce & Gabbana",
+    name: "Dolce & Gabbana Light Blue",
+    tags: ["dolce gabbana", "d&g", "light blue", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/dolce gabbana light blue.jpg",
+    sizes: [
+      { label: "10 мл", price: 288 },
+      { label: "12 мл", price: 360 },
+      { label: "15 мл", price: 435 },
+      { label: "20 мл", price: 579 },
+      { label: "25 мл", price: 723 },
+      { label: "30 мл", price: 867 },
+      { label: "50 мл", price: 1446 },
+      { label: "100 мл", price: 2895 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+    {
+    id: "p2",
+    type: "perfume",
+    category: "на_разлив",
+    marka: "Dior",
+    name: "J'adore Dior",
+    tags: ["dior", "jadore", "j'adore", "woman", "женский"],
+    description: "парфюмерия на разлив .",
+    image: "images/perfumes/jadore dior.jpg",
+    sizes: [
+      { label: "10 мл", price: 276 },
+      { label: "12 мл", price: 345 },
+      { label: "15 мл", price: 417 },
+      { label: "20 мл", price: 555 },
+      { label: "25 мл", price: 693 },
+      { label: "30 мл", price: 831 },
+      { label: "50 мл", price: 1386 },
+      { label: "100 мл", price: 2775 }
+    ],
+    sale: false,
+    featured: true
+  },
+
+  
+  {
+    id:"p1",
     type:"perfume",
-    category:"original",
-    marka: "ZarkoPerfume",
-    name:"Sending love Zarkoperfume",
-    tags:["original","унисекс"],
-    description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/zarkoperfume sending love.jpg",
-    sizes:[{label:"10 мл",price:1594}],
+    category:"на_разлив",
+    marka: "Lanvin",
+    name:"Lanvin Marry me",
+    tags:["lanvin","marry me","woman","женский"],
+    description:"парфюмерия на разлив .",
+    image:"images/perfumes/lanvin marry me.jpg",
+    sizes:[{label:"10 мл",price:312}, {label:"12 мл",price:374}, {label:"15 мл",price:468}, {label:"20 мл",price:624}, {label:"25 мл",price:780}, {label:"30 мл",price:936}, {label:"50 мл",price:1560}, {label:"100 мл",price:3120}],
     sale:false,
     featured:true
   },
 
+
   {
-    id:"p31",
-    type:"perfume",
-    category:"original",
-    marka: "Giorgio Armani",
-    name:"Acqua di Gio Giorgio Armani",
-    tags:["original","мужской"],
-    description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/acqua di gio giorgio armani.jpg",
-    sizes:[{label:"10 мл",price:1231}, {label:"20 мл",price:2362}, {label:"30 мл",price:4093}],
+    id:"j2",
+    type:"jewelry",
+    category:"бусины",
+    name:"СБ0001",
+    tags:["muncuq","бижутерия","бусины"],
+    description:"Бижутерия из бусин.",
+    image:"images/jewelry/СБ0001.jpg",
+    sizes:[{label:"1 шт",price:947}],
     sale:false,
     featured:true
   },
-
-  {
-    id:"p32",
-    type:"perfume",
-    category:"original",
-    marka: "Dolce Gabbana",
-    name:"Dolce Gabbana Lily",
-    tags:["original","женский"],
-    description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/dolce gabbana lily.jpg",
-    sizes:[{label:"10 мл",price:1538}, {label:"20 мл",price:2976}, {label:"30 мл",price:4314}],
-    sale:false,
-    featured:true
-  },
-
-  {
-    id:"p33",
-    type:"perfume",
-    category:"original",
-    marka: "Chanel",
-    name:"Allure Homme Sport Chanel",
-    tags:["original","мужской"],
-    description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/allure homme sport chanel.jpg",
-    sizes:[{label:"10 мл",price:2710}],
-    sale:false,
-    featured:true
-  },
-
-  {
-  id: "p34",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Dolce&Gabbana",
-  name: "Anthology L'Imperatrice 3",
-  tags: ["dolce&gabbana", "d&g", "l'imperatrice", "l'imperatrice 3", "anthology", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/dg limperatrice 3.jpg",
-  sizes: [
-    { label: "10 мл", price: 327 },
-    { label: "12 мл", price: 405 },
-    { label: "15 мл", price: 486 },
-    { label: "20 мл", price: 651 },
-    { label: "25 мл", price: 813 },
-    { label: "30 мл", price: 975 },
-    { label: "50 мл", price: 1626 },
-    { label: "100 мл", price: 3255 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p35",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Chanel",
-  name: "Coco Mademoiselle",
-  tags: ["chanel", "coco mademoiselle", "mademoiselle", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel coco mademoiselle.jpg",
-  sizes: [
-    { label: "10 мл", price: 312 },
-    { label: "12 мл", price: 390 },
-    { label: "15 мл", price: 471 },
-    { label: "20 мл", price: 627 },
-    { label: "25 мл", price: 783 },
-    { label: "30 мл", price: 939 },
-    { label: "50 мл", price: 1566 },
-    { label: "100 мл", price: 3135 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p36",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Yves Rocher",
-  name: "Comme une Evidence",
-  tags: ["yves rocher", "comme une evidence", "evidence", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/yves rocher comme une evidence.jpg",
-  sizes: [
-    { label: "10 мл", price: 327 },
-    { label: "12 мл", price: 405 },
-    { label: "15 мл", price: 486 },
-    { label: "20 мл", price: 651 },
-    { label: "25 мл", price: 813 },
-    { label: "30 мл", price: 975 },
-    { label: "50 мл", price: 1626 },
-    { label: "100 мл", price: 3255 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p37",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Chanel",
-  name: "Bleu de Chanel",
-  tags: ["chanel", "bleu de chanel", "blue de chanel", "мужской", "men"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/bleu de chanel.jpg",
-  sizes: [
-    { label: "10 мл", price: 327 },
-    { label: "12 мл", price: 405 },
-    { label: "15 мл", price: 486 },
-    { label: "20 мл", price: 651 },
-    { label: "25 мл", price: 813 },
-    { label: "30 мл", price: 975 },
-    { label: "50 мл", price: 1626 },
-    { label: "100 мл", price: 3255 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p38",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Chanel",
-  name: "Platinum Égoïste",
-  tags: ["chanel", "platinum egoiste", "egoiste", "мужской", "men"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel platinum egoiste.jpg",
-  sizes: [
-    { label: "10 мл", price: 264 },
-    { label: "12 мл", price: 330 },
-    { label: "15 мл", price: 396 },
-    { label: "20 мл", price: 531 },
-    { label: "25 мл", price: 663 },
-    { label: "30 мл", price: 795 },
-    { label: "50 мл", price: 1326 },
-    { label: "100 мл", price: 2655 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p39",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Nasomatto",
-  name: "Black Afgano",
-  tags: ["nasomatto", "black afgano", "afgano", "unisex", "унисекс"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/nasomatto black afgano.jpg",
-  sizes: [
-    { label: "10 мл", price: 1164 },
-    { label: "12 мл", price: 1455 },
-    { label: "15 мл", price: 1749 },
-    { label: "20 мл", price: 2331 },
-    { label: "25 мл", price: 2913 },
-    { label: "30 мл", price: 3495 },
-    { label: "50 мл", price: 5826 },
-    { label: "100 мл", price: 11655 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p40",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Yves Saint Laurent",
-  name: "Libre",
-  tags: ["yves saint laurent", "ysl", "libre", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/ysl libre.jpg",
-  sizes: [
-    { label: "10 мл", price: 384 },
-    { label: "12 мл", price: 480 },
-    { label: "15 мл", price: 579 },
-    { label: "20 мл", price: 771 },
-    { label: "25 мл", price: 963 },
-    { label: "30 мл", price: 1155 },
-    { label: "50 мл", price: 1926 },
-    { label: "100 мл", price: 3855 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p41",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Versace",
-  name: "Eros",
-  tags: ["versace", "eros", "мужской", "men"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/versace eros.jpg",
-  sizes: [
-    { label: "10 мл", price: 288 },
-    { label: "12 мл", price: 360 },
-    { label: "15 мл", price: 435 },
-    { label: "20 мл", price: 579 },
-    { label: "25 мл", price: 723 },
-    { label: "30 мл", price: 867 },
-    { label: "50 мл", price: 1446 },
-    { label: "100 мл", price: 2895 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p42",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Chanel",
-  name: "Chance Eau Fraîche",
-  tags: ["chanel", "chance", "chance fresh", "chance eau fraiche", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel chance eau fraiche.jpg",
-  sizes: [
-    { label: "10 мл", price: 372 },
-    { label: "12 мл", price: 465 },
-    { label: "15 мл", price: 561 },
-    { label: "20 мл", price: 747 },
-    { label: "25 мл", price: 933 },
-    { label: "30 мл", price: 1119 },
-    { label: "50 мл", price: 1866 },
-    { label: "100 мл", price: 3735 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p43",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Giorgio Armani",
-  name: "Acqua di Gio",
-  tags: ["giorgio armani", "acqua di gio", "мужской", "men"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/acqua di gio giorgio armani.jpg",
-  sizes: [
-    { label: "10 мл", price: 327 },
-    { label: "12 мл", price: 405 },
-    { label: "15 мл", price: 486 },
-    { label: "20 мл", price: 651 },
-    { label: "25 мл", price: 813 },
-    { label: "30 мл", price: 975 },
-    { label: "50 мл", price: 1626 },
-    { label: "100 мл", price: 3255 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p44",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Kajal",
-  name: "Almaz",
-  tags: ["kajal", "almaz", "унисекс", "unisex"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/kajal almaz.jpg",
-  sizes: [
-    { label: "10 мл", price: 504 },
-    { label: "12 мл", price: 630 },
-    { label: "15 мл", price: 759 },
-    { label: "20 мл", price: 1011 },
-    { label: "25 мл", price: 1263 },
-    { label: "30 мл", price: 1515 },
-    { label: "50 мл", price: 2526 },
-    { label: "100 мл", price: 5055 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p45",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Lacoste",
-  name: "Lacoste White",
-  tags: ["lacoste", "lacoste white", "мужской", "men"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/lacoste white.jpg",
-  sizes: [
-    { label: "10 мл", price: 288 },
-    { label: "12 мл", price: 360 },
-    { label: "15 мл", price: 435 },
-    { label: "20 мл", price: 579 },
-    { label: "25 мл", price: 723 },
-    { label: "30 мл", price: 867 },
-    { label: "50 мл", price: 1446 },
-    { label: "100 мл", price: 2895 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p46",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Maison Francis Kurkdjian",
-  name: "Baccarat Rouge 540",
-  tags: ["maison francis kurkdjian", "baccarat rouge 540", "baccarat", "унисекс", "unisex"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/baccarat rouge 540.jpg",
-  sizes: [
-    { label: "10 мл", price: 648 },
-    { label: "12 мл", price: 810 },
-    { label: "15 мл", price: 975 },
-    { label: "20 мл", price: 1299 },
-    { label: "25 мл", price: 1623 },
-    { label: "30 мл", price: 1947 },
-    { label: "50 мл", price: 3246 },
-    { label: "100 мл", price: 6495 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p47",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Amouage",
-  name: "Guidance",
-  tags: ["amouage", "guidance", "унисекс", "unisex"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/amouage guidance.jpg",
-  sizes: [
-    { label: "10 мл", price: 876 },
-    { label: "12 мл", price: 1095 },
-    { label: "15 мл", price: 1317 },
-    { label: "20 мл", price: 1755 },
-    { label: "25 мл", price: 2193 },
-    { label: "30 мл", price: 2631 },
-    { label: "50 мл", price: 4386 },
-    { label: "100 мл", price: 8775 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p48",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Antonio Banderas",
-  name: "Blue Seduction",
-  tags: ["antonio banderas", "blue", "blue seduction", "мужской", "men"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/antonio banderas blue.jpg",
-  sizes: [
-    { label: "10 мл", price: 300 },
-    { label: "12 мл", price: 375 },
-    { label: "15 мл", price: 453 },
-    { label: "20 мл", price: 603 },
-    { label: "25 мл", price: 753 },
-    { label: "30 мл", price: 903 },
-    { label: "50 мл", price: 1506 },
-    { label: "100 мл", price: 3015 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p49",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Thomas Kosmala",
-  name: "No 4 Apres",
-  tags: ["thomas kosmala", "no 4 apres", "унисекс", "unisex"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/thomas kosmala no 4 apres.jpg",
-  sizes: [
-    { label: "10 мл", price: 540 },
-    { label: "12 мл", price: 675 },
-    { label: "15 мл", price: 813 },
-    { label: "20 мл", price: 1083 },
-    { label: "25 мл", price: 1353 },
-    { label: "30 мл", price: 1623 },
-    { label: "50 мл", price: 2706 },
-    { label: "100 мл", price: 5415 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p50",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Kilian",
-  name: "Good Girl Gone Bad",
-  tags: ["kilian", "good girl gone bad", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/kilian good girl gone bad.jpg",
-  sizes: [
-    { label: "10 мл", price: 576 },
-    { label: "12 мл", price: 720 },
-    { label: "15 мл", price: 867 },
-    { label: "20 мл", price: 1155 },
-    { label: "25 мл", price: 1443 },
-    { label: "30 мл", price: 1731 },
-    { label: "50 мл", price: 3606 },
-    { label: "100 мл", price: 5775 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p51",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Marc Antoine Barrois",
-  name: "Ganymede",
-  tags: ["marc antoine barrois", "ganymede", "унисекс", "unisex"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/marc antoine barrois ganymede.jpg",
-  sizes: [
-    { label: "10 мл", price: 1380 },
-    { label: "12 мл", price: 1725 },
-    { label: "15 мл", price: 2073 },
-    { label: "20 мл", price: 2763 },
-    { label: "25 мл", price: 3453 },
-    { label: "30 мл", price: 4143 },
-    { label: "50 мл", price: 6906 },
-    { label: "100 мл", price: 13815 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p52",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Lancome",
-  name: "Idole",
-  tags: ["lancome", "idole", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/lancome idole.jpg",
-  sizes: [
-    { label: "10 мл", price: 384 },
-    { label: "12 мл", price: 480 },
-    { label: "15 мл", price: 579 },
-    { label: "20 мл", price: 771 },
-    { label: "25 мл", price: 963 },
-    { label: "30 мл", price: 1155 },
-    { label: "50 мл", price: 1926 },
-    { label: "100 мл", price: 3855 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p53",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Narciso Rodriguez",
-  name: "For Her",
-  tags: ["narciso rodriguez", "for her", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/narciso rodriguez for her.jpg",
-  sizes: [
-    { label: "10 мл", price: 360 },
-    { label: "12 мл", price: 432 },
-    { label: "15 мл", price: 543 },
-    { label: "20 мл", price: 723 },
-    { label: "25 мл", price: 903 },
-    { label: "30 мл", price: 1083 },
-    { label: "50 мл", price: 1806 },
-    { label: "100 мл", price: 3615 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p54",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Lacoste",
-  name: "Pour Femme Timeless",
-  tags: ["lacoste", "pour femme timeless", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/lacoste pour femme timeless.jpg",
-  sizes: [
-    { label: "10 мл", price: 360 },
-    { label: "12 мл", price: 432 },
-    { label: "15 мл", price: 543 },
-    { label: "20 мл", price: 723 },
-    { label: "25 мл", price: 903 },
-    { label: "30 мл", price: 1083 },
-    { label: "50 мл", price: 1806 },
-    { label: "100 мл", price: 3615 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p55",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Tiziana Terenzi",
-  name: "Cassiopea",
-  tags: ["tiziana terenzi", "cassiopea", "унисекс", "unisex"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/tiziana terenzi cassiopea.jpg",
-  sizes: [
-    { label: "10 мл", price: 360 },
-    { label: "12 мл", price: 432 },
-    { label: "15 мл", price: 543 },
-    { label: "20 мл", price: 723 },
-    { label: "25 мл", price: 903 },
-    { label: "30 мл", price: 1083 },
-    { label: "50 мл", price: 1806 },
-    { label: "100 мл", price: 3615 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p56",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Trussardi",
-  name: "My Land",
-  tags: ["trussardi", "my land", "мужской", "men"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/trussardi my land.jpg",
-  sizes: [
-    { label: "10 мл", price: 432 },
-    { label: "12 мл", price: 540 },
-    { label: "15 мл", price: 651 },
-    { label: "20 мл", price: 867 },
-    { label: "25 мл", price: 1083 },
-    { label: "30 мл", price: 1299 },
-    { label: "50 мл", price: 2166 },
-    { label: "100 мл", price: 4335 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p57",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Parfums de Marly",
-  name: "Delina",
-  tags: ["parfums de marly", "delina", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/parfums de marly delina.jpg",
-  sizes: [
-    { label: "10 мл", price: 384 },
-    { label: "12 мл", price: 480 },
-    { label: "15 мл", price: 579 },
-    { label: "20 мл", price: 771 },
-    { label: "25 мл", price: 963 },
-    { label: "30 мл", price: 1155 },
-    { label: "50 мл", price: 1926 },
-    { label: "100 мл", price: 3855 }
-  ],
-  sale: false,
-  featured: false
-},
-
-{
-  id: "p58",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Attar Collection",
-  name: "Hayati",
-  tags: ["attar collection", "hayati", "унисекс", "unisex"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/attar collection hayati.jpg",
-  sizes: [
-    { label: "10 мл", price: 327 },
-    { label: "12 мл", price: 405 },
-    { label: "15 мл", price: 486 },
-    { label: "20 мл", price: 651 },
-    { label: "25 мл", price: 813 },
-    { label: "30 мл", price: 975 },
-    { label: "50 мл", price: 1626 },
-    { label: "100 мл", price: 3255 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p59",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Byredo",
-  name: "Blanche",
-  tags: ["byredo", "blanche", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/byredo blanche.jpg",
-  sizes: [
-    { label: "10 мл", price: 372 },
-    { label: "12 мл", price: 465 },
-    { label: "15 мл", price: 561 },
-    { label: "20 мл", price: 747 },
-    { label: "25 мл", price: 933 },
-    { label: "30 мл", price: 1119 },
-    { label: "50 мл", price: 1866 },
-    { label: "100 мл", price: 3735 }
-  ],
-  sale: false,
-  featured: false
-},
-{
-  id: "p60",
-  type: "perfume",
-  category: "на_разлив",
-  marka: "Lanvin",
-  name: "Modern Princess",
-  tags: ["lanvin", "modern princess", "женский", "women"],
-  description: "парфюмерия на разлив .",
-  image: "images/perfumes/lanvin modern princess.jpg",
-  sizes: [
-    { label: "10 мл", price: 444 },
-    { label: "12 мл", price: 555 },
-    { label: "15 мл", price: 669 },
-    { label: "20 мл", price: 891 },
-    { label: "25 мл", price: 1113 },
-    { label: "30 мл", price: 1335 },
-    { label: "50 мл", price: 2226 },
-    { label: "100 мл", price: 4455 }
-  ],
-  sale: false,
-  featured: false
-},
 
 
   {
@@ -1339,16 +1599,5 @@ const PRODUCTS = [
     sale:false,
     featured:true
   },
-  {
-    id:"j2",
-    type:"jewelry",
-    category:"бусины",
-    name:"СБ0001",
-    tags:["muncuq","бижутерия","бусины"],
-    description:"Бижутерия из бусин.",
-    image:"images/jewelry/СБ0001.jpg",
-    sizes:[{label:"1 шт",price:947}],
-    sale:false,
-    featured:true
-  }
+
 ];

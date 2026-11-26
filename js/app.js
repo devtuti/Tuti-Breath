@@ -21,12 +21,27 @@ function renderHome(){
 
     <div class="sale-content">
       <h3>Скидка 12% на первый заказ</h3>
-      <p>
+      <p style="color:#483D8B;">
         При первой покупке аромата у нас
         вы получите скидку <strong>12%</strong>.
       </p>
       <span>Подарок для новых клиентов Tuti Breath 💕 </span>
     </div>
+    
+  </div>
+
+    <div class="sale-banner">
+    <div class="sale-icon">🎁 </div>
+
+    <div class="sale-content">
+      <h3>10 мл в подарок</h3>
+      <p style="color:#483D8B;">
+        
+        Приведи друга <strong>Друзьям скидка 12%</strong>.
+      </p>
+      <span>Подарок для новых клиентов Tuti Breath 💕 </span>
+    </div>
+    
   </div>
 `;
   bindCards();updateFavCount();

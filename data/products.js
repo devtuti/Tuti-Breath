@@ -3,7 +3,266 @@
 // Все данные о товарах меняйте в основном в этом файле.
 // =====================================================
 const PRODUCTS = [
+
   {
+    id:"p81",
+    type:"perfume",
+    category:"original",
+    marka: "ByBozo",
+    name:"ByBozo Habibi",
+    tags:["original","унисекс"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/bybozo habibi.jpg",
+    sizes:[{label:"10 мл",price:2381}, {label:"20 мл",price:4760}, ],
+    sale:false,
+    featured:true
+  },
+
+    {
+    id:"p80",
+    type:"perfume",
+    category:"original",
+    marka: "ByBozo",
+    name:"ByBozo Sea Breeze",
+    tags:["original","унисекс"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/bybozo sea breeze.jpg",
+    sizes:[{label:"10 мл",price:2048}, {label:"20 мл",price:4094}, {label:"30 мл",price:6141}, ],
+    sale:false,
+    featured:true
+  },
+
+  {
+  id: "p79",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Lattafa",
+  name: "Yara",
+  tags: ["lattafa", "yara", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/lattafa yara.jpg",
+  sizes: [
+    { label: "10 мл", price: 288 },
+    { label: "12 мл", price: 360 },
+    { label: "15 мл", price: 435 },
+    { label: "20 мл", price: 579 },
+    { label: "25 мл", price: 723 },
+    { label: "30 мл", price: 867 },
+    { label: "50 мл", price: 1446 },
+    { label: "100 мл", price: 2895 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p78",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Marc Antoine Barrois",
+  name: "Tilia",
+  tags: ["marc antoine barrois", "tilia", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/marc antoine barrois tilia.jpg",
+  sizes: [
+    { label: "10 мл", price: 468 },
+    { label: "12 мл", price: 585 },
+    { label: "15 мл", price: 705 },
+    { label: "20 мл", price: 939 },
+    { label: "25 мл", price: 1173 },
+    { label: "30 мл", price: 1407 },
+    { label: "50 мл", price: 2346 },
+    { label: "100 мл", price: 4695 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p77",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Byredo",
+  name: "Mojave Ghost",
+  tags: ["byredo", "mojave ghost", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/byredo mojave ghost.jpg",
+  sizes: [
+    { label: "10 мл", price: 384 },
+    { label: "12 мл", price: 480 },
+    { label: "15 мл", price: 579 },
+    { label: "20 мл", price: 771 },
+    { label: "25 мл", price: 963 },
+    { label: "30 мл", price: 1155 },
+    { label: "50 мл", price: 1926 },
+    { label: "100 мл", price: 3855 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p76",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Lanvin",
+  name: "Eclat",
+  tags: ["lanvin", "eclat", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/lanvin eclat.jpg",
+  sizes: [
+    { label: "10 мл", price: 288 },
+    { label: "12 мл", price: 360 },
+    { label: "15 мл", price: 435 },
+    { label: "20 мл", price: 579 },
+    { label: "25 мл", price: 723 },
+    { label: "30 мл", price: 867 },
+    { label: "50 мл", price: 1446 },
+    { label: "100 мл", price: 2895 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p75",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Attar Collection",
+  name: "Crystal Love For Her",
+  tags: ["attar collection", "crystal love", "crystal love for her", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/attar collection crystal love for her.jpg",
+  sizes: [
+    { label: "10 мл", price: 324 },
+    { label: "12 мл", price: 405 },
+    { label: "15 мл", price: 489 },
+    { label: "20 мл", price: 651 },
+    { label: "25 мл", price: 813 },
+    { label: "30 мл", price: 975 },
+    { label: "50 мл", price: 1626 },
+    { label: "100 мл", price: 3255 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p74",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Avon",
+  name: "Today",
+  tags: ["avon", "today", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/avon today.jpg",
+  sizes: [
+    { label: "10 мл", price: 324 },
+    { label: "12 мл", price: 405 },
+    { label: "15 мл", price: 489 },
+    { label: "20 мл", price: 651 },
+    { label: "25 мл", price: 813 },
+    { label: "30 мл", price: 975 },
+    { label: "50 мл", price: 1626 },
+    { label: "100 мл", price: 3255 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p73",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Amouage",
+  name: "Interlude",
+  tags: ["amouage", "interlude", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/amouage interlude.jpg",
+  sizes: [
+    { label: "10 мл", price: 396 },
+    { label: "12 мл", price: 495 },
+    { label: "15 мл", price: 597 },
+    { label: "20 мл", price: 795 },
+    { label: "25 мл", price: 1008 },
+    { label: "30 мл", price: 1209 },
+    { label: "50 мл", price: 2016 },
+    { label: "100 мл", price: 4032 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p72",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Givenchy",
+  name: "L'Interdit Rouge",
+  tags: ["givenchy", "l'interdit", "l'interdit rouge", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/givenchy l'interdit rouge.jpg",
+  sizes: [
+    { label: "10 мл", price: 552 },
+    { label: "12 мл", price: 690 },
+    { label: "15 мл", price: 831 },
+    { label: "20 мл", price: 1107 },
+    { label: "25 мл", price: 1383 },
+    { label: "30 мл", price: 1659 },
+    { label: "50 мл", price: 2766 },
+    { label: "100 мл", price: 5535 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p71",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Giorgio Armani",
+  name: "My Way Intense",
+  tags: ["giorgio armani", "my way", "my way intense", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/giorgio armani my way intense.jpg",
+  sizes: [
+    { label: "10 мл", price: 375 },
+    { label: "12 мл", price: 465 },
+    { label: "15 мл", price: 561 },
+    { label: "20 мл", price: 750 },
+    { label: "25 мл", price: 936 },
+    { label: "30 мл", price: 1122 },
+    { label: "50 мл", price: 1872 },
+    { label: "100 мл", price: 3744 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p70",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Memo Paris",
+  name: "Marfa",
+  tags: ["memo paris", "marfa", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/memo paris marfa.jpg",
+  sizes: [
+    { label: "10 мл", price: 360 },
+    { label: "12 мл", price: 432 },
+    { label: "15 мл", price: 543 },
+    { label: "20 мл", price: 723 },
+    { label: "25 мл", price: 903 },
+    { label: "30 мл", price: 1083 },
+    { label: "50 мл", price: 1806 },
+    { label: "100 мл", price: 3615 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
   id: "p69",
   type: "perfume",
   category: "на_разлив",
@@ -1572,7 +1831,7 @@ const PRODUCTS = [
     featured:true
   },
 
-
+/* jewelry */
   {
     id:"j2",
     type:"jewelry",
@@ -1596,6 +1855,377 @@ const PRODUCTS = [
     description:"Бижутерия ручной работы из глины.",
     image:"images/jewelry/СГ0001.jpg",
     sizes:[{label:"1 шт",price:557}],
+    sale:false,
+    featured:true
+  },
+
+  /* CAR */
+
+   {
+    id:"c14",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 14",
+    tags:["car","флаконы","машина","unisex"],
+    description:"Для машины флаконы.",
+    image:"images/car/car unisex4.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"c13",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 13",
+    tags:["car","флаконы","машина","unisex"],
+    description:"Для машины флаконы.",
+    image:"images/car/car unisex3.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"c12",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 12",
+    tags:["car","флаконы","машина","unisex"],
+    description:"Для машины флаконы.",
+    image:"images/car/car unisex2.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"c11",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 11",
+    tags:["car","флаконы","машина","unisex"],
+    description:"Для машины флаконы.",
+    image:"images/car/car unisex1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c10",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 10",
+    tags:["car","флаконы","машина","woman"],
+    description:"Для машины флаконы.",
+    image:"images/car/car woman1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c9",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 9",
+    tags:["car","флаконы","машина","man"],
+    description:"Для машины флаконы.",
+    image:"images/car/car man5.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c8",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 8",
+    tags:["car","флаконы","машина","man"],
+    description:"Для машины флаконы.",
+    image:"images/car/car man4.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c7",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 7",
+    tags:["car","флаконы","машина","man"],
+    description:"Для машины флаконы.",
+    image:"images/car/car man3.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c6",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 6",
+    tags:["car","флаконы","машина","man"],
+    description:"Для машины флаконы.",
+    image:"images/car/car man2.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+
+  {
+    id:"c5",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 5",
+    tags:["car","флаконы","машина","man"],
+    description:"Для машины флаконы.",
+    image:"images/car/car man1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c4",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 4",
+    tags:["car","флаконы","машина"],
+    description:"Для машины флаконы.",
+    image:"images/car/car4.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c3",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 3",
+    tags:["car","флаконы","машина"],
+    description:"Для машины флаконы.",
+    image:"images/car/car3.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c2",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 2",
+    tags:["car","флаконы","машина"],
+    description:"Для машины флаконы.",
+    image:"images/car/car1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+  {
+    id:"c1",
+    type:"perfume",
+    category:"car",
+    name:"Машины флаконы 1",
+    tags:["car","флаконы","машина"],
+    description:"Для машины флаконы.",
+    image:"images/car/car2.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   /* JUNIOR */
+
+    {
+    id:"ju8",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы унисекс 8",
+    tags:["junior","флаконы","детский","unisex","унисекс"],
+    description:"Детские флаконы унисекс.",
+    image:"images/junior/junior unisex1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+    {
+    id:"ju7",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы для девочек 7",
+    tags:["junior","флаконы","детский","girl","для девочек"],
+    description:"Детские флаконы для девочек.",
+    image:"images/junior/junior girl1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+    {
+    id:"ju6",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы для малчика 6",
+    tags:["junior","флаконы","детский","boy","малчик"],
+    description:"Детские флаконы для малчика.",
+    image:"images/junior/junior boy2.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"ju5",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы для малчика 5",
+    tags:["junior","флаконы","детский","boy","малчик"],
+    description:"Детские флаконы для малчика.",
+    image:"images/junior/junior boy1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"ju4",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы 4",
+    tags:["junior","флаконы","детский"],
+    description:"Детские флаконы.",
+    image:"images/junior/junior4.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"ju3",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы 3",
+    tags:["junior","флаконы","детский"],
+    description:"Детские флаконы.",
+    image:"images/junior/junior3.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"ju2",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы 2",
+    tags:["junior","флаконы","детский"],
+    description:"Детские флаконы.",
+    image:"images/junior/junior2.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+    {
+    id:"ju1",
+    type:"perfume",
+    category:"junior",
+    name:"Детские флаконы 1",
+    tags:["junior","флаконы","детский"],
+    description:"Детские флаконы.",
+    image:"images/junior/junior1.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   /* BOX */
+
+   {
+    id:"b6",
+    type:"perfume",
+    category:"box",
+    name:"Набор 6",
+    tags:["box","флаконы","набор"],
+    description:"5мл набор.",
+    image:"images/box/box6.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"b5",
+    type:"perfume",
+    category:"box",
+    name:"Набор 5",
+    tags:["box","флаконы","набор"],
+    description:"5мл набор.",
+    image:"images/box/box5.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"b4",
+    type:"perfume",
+    category:"box",
+    name:"Набор 4",
+    tags:["box","флаконы","набор"],
+    description:"5мл набор.",
+    image:"images/box/box4.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"b3",
+    type:"perfume",
+    category:"box",
+    name:"Набор 3",
+    tags:["box","флаконы","набор"],
+    description:"5мл набор.",
+    image:"images/box/box3.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"b2",
+    type:"perfume",
+    category:"box",
+    name:"Набор 2",
+    tags:["box","флаконы","набор"],
+    description:"5мл набор.",
+    image:"images/box/box2.jpg",
+    sizes:[{label:"1 шт",price:0}],
+    sale:false,
+    featured:true
+  },
+
+    {
+    id:"b1",
+    type:"perfume",
+    category:"box",
+    name:"Набор 1",
+    tags:["box","флаконы","набор"],
+    description:"5мл набор.",
+    image:"images/box/box1.jpg",
+    sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
   },

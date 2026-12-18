@@ -5,6 +5,301 @@
 const PRODUCTS = [
 
   {
+    id:"p95",
+    type:"perfume",
+    category:"original",
+    marka: "ByBozo",
+    name:"Topless",
+    tags:["original","унисекс"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/bybozo topless.jpg",
+    sizes:[{label:"10 мл",price:2477}, ],
+    sale:false,
+    featured:true
+  },
+
+   {
+    id:"p94",
+    type:"perfume",
+    category:"original",
+    marka: "Essential Parfums",
+    name:"Bois Imperial",
+    tags:["original","унисекс"],
+    description:"Оригинальная парфюмерия.",
+    image:"images/perfumes/bois imperial essential parfums.jpg",
+    sizes:[{label:"10 мл",price:1666}, ],
+    sale:false,
+    featured:true
+  },
+
+  {
+  id: "p93",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Armand Basi",
+  name: "In Red",
+  tags: ["armand basi", "in red", "мужской", "men"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/armand basi in red.jpg",
+  sizes: [
+    { label: "10 мл", price: 312 },
+    { label: "12 мл", price: 374 },
+    { label: "15 мл", price: 468 },
+    { label: "20 мл", price: 624 },
+    { label: "25 мл", price: 780 },
+    { label: "30 мл", price: 936 },
+    { label: "50 мл", price: 1560 },
+    { label: "100 мл", price: 3120 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p92",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Orto Parisi",
+  name: "Megamare",
+  tags: ["orto parisi", "megamare", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/orto parisi megamare.jpg",
+  sizes: [
+    { label: "10 мл", price: 1922 },
+    { label: "12 мл", price: 2306 },
+    { label: "15 мл", price: 2883 },
+    { label: "20 мл", price: 3844 },
+    { label: "25 мл", price: 4805 },
+    { label: "30 мл", price: 5766 },
+    { label: "50 мл", price: 9610 },
+    { label: "100 мл", price: 19219 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p91",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Escentric Molecules",
+  name: "05",
+  tags: ["escentric molecules", "05", "molecule 05", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/escentric molecules 05.jpg",
+  sizes: [
+    { label: "10 мл", price: 736 },
+    { label: "12 мл", price: 884 },
+    { label: "15 мл", price: 1104 },
+    { label: "20 мл", price: 1473 },
+    { label: "25 мл", price: 1841 },
+    { label: "30 мл", price: 2209 },
+    { label: "50 мл", price: 3682 },
+    { label: "100 мл", price: 7363 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p90",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Chanel",
+  name: "No 5",
+  tags: ["chanel", "no 5", "chanel no 5", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/chanel no 5.jpg",
+  sizes: [
+    { label: "10 мл", price: 275 },
+    { label: "12 мл", price: 329 },
+    { label: "15 мл", price: 412 },
+    { label: "20 мл", price: 549 },
+    { label: "25 мл", price: 686 },
+    { label: "30 мл", price: 824 },
+    { label: "50 мл", price: 1373 },
+    { label: "100 мл", price: 2746 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p89",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Chanel",
+  name: "Chance Tendre",
+  tags: ["chanel", "chance", "chance tendre", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/chanel chance tendre.jpg",
+  sizes: [
+    { label: "10 мл", price: 362 },
+    { label: "12 мл", price: 434 },
+    { label: "15 мл", price: 543 },
+    { label: "20 мл", price: 724 },
+    { label: "25 мл", price: 905 },
+    { label: "30 мл", price: 1086 },
+    { label: "50 мл", price: 1810 },
+    { label: "100 мл", price: 3619 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p88",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Trussardi",
+  name: "Donna",
+  tags: ["trussardi", "donna", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/trussardi donna.jpg",
+  sizes: [
+    { label: "10 мл", price: 312 },
+    { label: "12 мл", price: 374 },
+    { label: "15 мл", price: 468 },
+    { label: "20 мл", price: 624 },
+    { label: "25 мл", price: 780 },
+    { label: "30 мл", price: 936 },
+    { label: "50 мл", price: 1560 },
+    { label: "100 мл", price: 3120 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p87",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Marc Antoine Barrois",
+  name: "Aldebaran",
+  tags: ["marc antoine barrois", "aldebaran", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/marc antoine barrois aldebaran.jpg",
+  sizes: [
+    { label: "10 мл", price: 997 },
+    { label: "12 мл", price: 1197 },
+    { label: "15 мл", price: 1496 },
+    { label: "20 мл", price: 1995 },
+    { label: "25 мл", price: 2494 },
+    { label: "30 мл", price: 2992 },
+    { label: "50 мл", price: 4987 },
+    { label: "100 мл", price: 9974 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p86",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Le Labo",
+  name: "Santal 33",
+  tags: ["le labo", "santal 33", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/le labo santal 33.jpg",
+  sizes: [
+    { label: "10 мл", price: 424 },
+    { label: "12 мл", price: 509 },
+    { label: "15 мл", price: 636 },
+    { label: "20 мл", price: 849 },
+    { label: "25 мл", price: 1061 },
+    { label: "30 мл", price: 1273 },
+    { label: "50 мл", price: 2122 },
+    { label: "100 мл", price: 4243 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p85",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Louis Vuitton",
+  name: "Symphony",
+  tags: ["louis vuitton", "symphony", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/louis vuitton symphony.jpg",
+  sizes: [
+    { label: "10 мл", price: 911 },
+    { label: "12 мл", price: 1093 },
+    { label: "15 мл", price: 1367 },
+    { label: "20 мл", price: 1822 },
+    { label: "25 мл", price: 2278 },
+    { label: "30 мл", price: 2733 },
+    { label: "50 мл", price: 4555 },
+    { label: "100 мл", price: 9110 }
+  ],
+  sale: false,
+  featured: false
+},
+{
+  id: "p84",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Creed",
+  name: "Eladaria",
+  tags: ["eladaria", "женский", "women"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/eladaria.jpg",
+  sizes: [
+    { label: "10 мл", price: 290 },
+    { label: "12 мл", price: 348 },
+    { label: "15 мл", price: 435 },
+    { label: "20 мл", price: 580 },
+    { label: "25 мл", price: 725 },
+    { label: "30 мл", price: 869 },
+    { label: "50 мл", price: 1449 },
+    { label: "100 мл", price: 2898 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
+  id: "p83",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Ex Nihilo",
+  name: "Blue Talisman",
+  tags: ["ex nihilo", "blue talisman", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/ex nihilo blue talisman.jpg",
+  sizes: [
+    { label: "10 мл", price: 697 },
+    { label: "12 мл", price: 837 },
+    { label: "15 мл", price: 1046 },
+    { label: "20 мл", price: 1395 },
+    { label: "25 мл", price: 1744 },
+    { label: "30 мл", price: 2092 },
+    { label: "50 мл", price: 3487 },
+    { label: "100 мл", price: 6974 }
+  ],
+  sale: false,
+  featured: false
+},
+
+{
+  id: "p82",
+  type: "perfume",
+  category: "на_разлив",
+  marka: "Ex Nihilo",
+  name: "Fleur Narcotique",
+  tags: ["ex nihilo", "fleur narcotique", "унисекс", "unisex"],
+  description: "парфюмерия на разлив .",
+  image: "images/perfumes/ex nihilo fleur narcotique.jpg",
+  sizes: [
+    { label: "10 мл", price: 649 },
+    { label: "12 мл", price: 779 },
+    { label: "15 мл", price: 973 },
+    { label: "20 мл", price: 1298 },
+    { label: "25 мл", price: 1622 },
+    { label: "30 мл", price: 1947 },
+    { label: "50 мл", price: 3245 },
+    { label: "100 мл", price: 6490 }
+  ],
+  sale: false,
+  featured: false
+},
+
+  {
     id:"p81",
     type:"perfume",
     category:"original",

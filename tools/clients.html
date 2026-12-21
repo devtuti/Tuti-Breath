@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Рассылка клиентам — TutiBreath (служебная страница)</title>
+<script>try{var t=localStorage.getItem("tb_theme");t=t?JSON.parse(t):"light";document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+ .tool{max-width:900px;margin:0 auto;padding:30px 22px 90px}
+ .tool h1{font-size:clamp(34px,5vw,54px);margin-bottom:8px}
+ .tool .lead{color:var(--muted);margin:0 0 24px}
+ .tool textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;background:var(--paper);padding:12px 14px;min-height:110px;outline:0}
+ .tool label{display:block;font-weight:800;font-size:13px;margin:18px 0 6px;color:var(--muted)}
+ .box{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-bottom:16px}
+ .warn{background:var(--amber-soft);border-radius:14px;padding:12px 16px;font-size:13.5px;margin-bottom:18px}
+ table{width:100%;border-collapse:collapse}
+ td,th{padding:10px 6px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:middle}
+ td.act{display:flex;gap:6px;flex-wrap:wrap}
+ .btn.sm{padding:8px 14px;font-size:13px}
+ tr.done td{opacity:.45}
+</style>
+</head>
+<body data-page="tools">
+<div class="tool">
+  <p><a href="../index.html" class="more">← на сайт</a></p>
+  <h1>Рассылка клиентам</h1>
+  <p class="lead">Служебная страница: готовит персональные сообщения со скидкой. Отправка идёт <b>с вашего телефона</b> — по одному клику на клиента. Данные никуда не отправляются и остаются в этом браузере.</p>
+  <div class="warn"><b>Важно:</b> писать с рекламой можно только тем, кто согласился получать от вас предложения (например, написал(а) вам сам(а) и не против акций). Не делайте массовых рассылок незнакомым людям — WhatsApp может заблокировать номер, а реклама без согласия нарушает закон «О рекламе».</div>
+
+  <div class="box">
+    <label for="list" style="margin-top:0">1. Клиенты — по одному в строке: «Имя, телефон»</label>
+    <textarea id="list" placeholder="Анна, +7 912 345-67-89&#10;Мария, 89123456780"></textarea>
+    <label for="tpl">2. Шаблон сообщения</label>
+    <select id="tpl" class="sel" style="width:100%"></select>
+    <label for="msg">3. Текст (можно править). {имя} {код} {скидка} {подарок} подставятся сами</label>
+    <textarea id="msg" style="min-height:130px"></textarea>
+    <p style="margin:12px 0 0"><button class="btn primary" id="go">Подготовить список</button></p>
+  </div>
+
+  <div class="box" id="res" hidden>
+    <table><thead><tr><th>Клиент</th><th>Отправить</th><th>Готово</th></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+</div>
+<script src="../data/config.js"></script>
+<script>
+const P = SITE.promo;
+const TPL = {
+  first:  { n: "Скидка на первый заказ", t: "Здравствуйте, {имя}! Это TutiBreath. Для вас скидка {скидка}% на заказ ароматов по промокоду {код}. Выбирайте на tutibreath.com и присылайте список — посчитаем и отправим." },
+  gift:   { n: "Подарок {подарок} мл",   t: "Здравствуйте, {имя}! В TutiBreath новым клиентам дарим {подарок} мл аромата к заказу. Загляните на tutibreath.com, выберите аромат и напишите нам." },
+  friend: { n: "Приведи друга",          t: "Здравствуйте, {имя}! Спасибо, что выбираете TutiBreath. Если порекомендуете нас подруге или другу, им скидка {скидка}% по промокоду {код}." },
+  newitem:{ n: "Новинки",                t: "Здравствуйте, {имя}! В каталоге TutiBreath появились новые ароматы: tutibreath.com/pages/perfume.html?sort=new — по промокоду {код} действует скидка {скидка}%." },
+  custom: { n: "Свой текст",             t: "Здравствуйте, {имя}! " }
+};
+const $ = s => document.querySelector(s);
+const tpl = $("#tpl");
+Object.entries(TPL).forEach(([k, v]) => tpl.insertAdjacentHTML("beforeend", `<option value="${k}">${v.n.replace("{подарок}", P.giftMl)}</option>`));
+const setMsg = () => $("#msg").value = TPL[tpl.value].t;
+tpl.onchange = setMsg; setMsg();
+
+const normPhone = s => { let d = String(s).replace(/\D/g, ""); if (d.length === 11 && d[0] === "8") d = "7" + d.slice(1); if (d.length === 10) d = "7" + d; return d; };
+const fill = (t, name) => t.replaceAll("{имя}", name || "").replaceAll("{код}", P.code).replaceAll("{скидка}", P.percent).replaceAll("{подарок}", P.giftMl).replace(/\s+,/g, ",").replace(/ {2,}/g, " ");
+const sent = JSON.parse(localStorage.getItem("tb_sent") || "{}");
+
+$("#go").onclick = () => {
+  const rows = $("#list").value.split("\n").map(l => l.trim()).filter(Boolean).map(l => {
+    const m = l.match(/^(.*?)[,;\t ]+([+\d][\d\s()+-]{8,})$/); return m ? { name: m[1].trim(), phone: normPhone(m[2]) } : { name: "", phone: normPhone(l) };
+  }).filter(r => r.phone.length >= 11);
+  $("#res").hidden = !rows.length;
+  $("#rows").innerHTML = rows.map(r => {
+    const text = fill($("#msg").value, r.name), key = tpl.value + ":" + r.phone;
+    return `<tr class="${sent[key] ? "done" : ""}" data-key="${key}"><td><b>${r.name || "—"}</b><br><small style="color:var(--muted)">+${r.phone}</small></td>
+      <td class="act"><a class="btn wa sm" target="_blank" rel="noopener" href="https://wa.me/${r.phone}?text=${encodeURIComponent(text)}">WhatsApp</a>
+      <button class="btn sm" data-copy="${encodeURIComponent(text)}">Копировать (MAX/Telegram)</button></td>
+      <td><input type="checkbox" ${sent[key] ? "checked" : ""} aria-label="Отправлено"></td></tr>`;
+  }).join("") || '<tr><td colspan="3">Не нашли ни одного номера. Формат: Имя, +7 912 345-67-89</td></tr>';
+};
+document.addEventListener("click", async e => {
+  const c = e.target.closest("[data-copy]"); if (c) { await navigator.clipboard.writeText(decodeURIComponent(c.dataset.copy)); c.textContent = "Скопировано ✓"; }
+});
+document.addEventListener("change", e => {
+  if (e.target.type !== "checkbox") return;
+  const tr = e.target.closest("tr"); sent[tr.dataset.key] = e.target.checked; tr.classList.toggle("done", e.target.checked);
+  localStorage.setItem("tb_sent", JSON.stringify(sent));
+});
+</script>
+</body>
+</html>

@@ -1,6 +1,11 @@
 // =====================================================
 // TUTIBREATH БАЗА ТОВАРОВ
 // Все данные о товарах меняйте в основном в этом файле.
+//
+// СКИДКА НА ТОВАР:   sale:true, salePercent:15      (цена пересчитается сама,
+//                    старая цена будет зачёркнута)
+// ЗНАЧКИ (Хит/Новинка/Аромат дня) и «характер аромата» — в файле data/meta.js
+// ОБЩИЕ НАСТРОЙКИ (телефон, промокод, акции) — в файле data/config.js
 // =====================================================
 const PRODUCTS = [
 
@@ -12,7 +17,7 @@ const PRODUCTS = [
     name:"Topless",
     tags:["original","унисекс"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/bybozo topless.jpg",
+    image:"images/perfumes/bybozo-topless.webp",
     sizes:[{label:"10 мл",price:2477}, ],
     sale:false,
     featured:true
@@ -26,7 +31,7 @@ const PRODUCTS = [
     name:"Bois Imperial",
     tags:["original","унисекс"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/bois imperial essential parfums.jpg",
+    image:"images/perfumes/bois-imperial-essential-parfums.webp",
     sizes:[{label:"10 мл",price:1666}, ],
     sale:false,
     featured:true
@@ -40,7 +45,7 @@ const PRODUCTS = [
   name: "In Red",
   tags: ["armand basi", "in red", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/armand basi in red.jpg",
+  image: "images/perfumes/armand-basi-in-red.webp",
   sizes: [
     { label: "10 мл", price: 312 },
     { label: "12 мл", price: 374 },
@@ -62,7 +67,7 @@ const PRODUCTS = [
   name: "Megamare",
   tags: ["orto parisi", "megamare", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/orto parisi megamare.jpg",
+  image: "images/perfumes/orto-parisi-megamare.webp",
   sizes: [
     { label: "10 мл", price: 1922 },
     { label: "12 мл", price: 2306 },
@@ -84,7 +89,7 @@ const PRODUCTS = [
   name: "05",
   tags: ["escentric molecules", "05", "molecule 05", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/escentric molecules 05.jpg",
+  image: "images/perfumes/escentric-molecules-05.webp",
   sizes: [
     { label: "10 мл", price: 736 },
     { label: "12 мл", price: 884 },
@@ -106,7 +111,7 @@ const PRODUCTS = [
   name: "No 5",
   tags: ["chanel", "no 5", "chanel no 5", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel no 5.jpg",
+  image: "images/perfumes/chanel-no-5.webp",
   sizes: [
     { label: "10 мл", price: 275 },
     { label: "12 мл", price: 329 },
@@ -128,7 +133,7 @@ const PRODUCTS = [
   name: "Chance Tendre",
   tags: ["chanel", "chance", "chance tendre", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel chance tendre.jpg",
+  image: "images/perfumes/chanel-chance-tendre.webp",
   sizes: [
     { label: "10 мл", price: 362 },
     { label: "12 мл", price: 434 },
@@ -150,7 +155,7 @@ const PRODUCTS = [
   name: "Donna",
   tags: ["trussardi", "donna", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/trussardi donna.jpg",
+  image: "images/perfumes/trussardi-donna.webp",
   sizes: [
     { label: "10 мл", price: 312 },
     { label: "12 мл", price: 374 },
@@ -172,7 +177,7 @@ const PRODUCTS = [
   name: "Aldebaran",
   tags: ["marc antoine barrois", "aldebaran", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/marc antoine barrois aldebaran.jpg",
+  image: "images/perfumes/marc-antoine-barrois-aldebaran.webp",
   sizes: [
     { label: "10 мл", price: 997 },
     { label: "12 мл", price: 1197 },
@@ -194,7 +199,7 @@ const PRODUCTS = [
   name: "Santal 33",
   tags: ["le labo", "santal 33", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/le labo santal 33.jpg",
+  image: "images/perfumes/le-labo-santal-33.webp",
   sizes: [
     { label: "10 мл", price: 424 },
     { label: "12 мл", price: 509 },
@@ -216,7 +221,7 @@ const PRODUCTS = [
   name: "Symphony",
   tags: ["louis vuitton", "symphony", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/louis vuitton symphony.jpg",
+  image: "images/perfumes/louis-vuitton-symphony.webp",
   sizes: [
     { label: "10 мл", price: 911 },
     { label: "12 мл", price: 1093 },
@@ -238,7 +243,7 @@ const PRODUCTS = [
   name: "Eladaria",
   tags: ["eladaria", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/eladaria.jpg",
+  image: "images/perfumes/eladaria.webp",
   sizes: [
     { label: "10 мл", price: 290 },
     { label: "12 мл", price: 348 },
@@ -261,7 +266,7 @@ const PRODUCTS = [
   name: "Blue Talisman",
   tags: ["ex nihilo", "blue talisman", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/ex nihilo blue talisman.jpg",
+  image: "images/perfumes/ex-nihilo-blue-talisman.webp",
   sizes: [
     { label: "10 мл", price: 697 },
     { label: "12 мл", price: 837 },
@@ -284,7 +289,7 @@ const PRODUCTS = [
   name: "Fleur Narcotique",
   tags: ["ex nihilo", "fleur narcotique", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/ex nihilo fleur narcotique.jpg",
+  image: "images/perfumes/ex-nihilo-fleur-narcotique.webp",
   sizes: [
     { label: "10 мл", price: 649 },
     { label: "12 мл", price: 779 },
@@ -307,7 +312,7 @@ const PRODUCTS = [
     name:"ByBozo Habibi",
     tags:["original","унисекс"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/bybozo habibi.jpg",
+    image:"images/perfumes/bybozo-habibi.webp",
     sizes:[{label:"10 мл",price:2381}, {label:"20 мл",price:4760}, ],
     sale:false,
     featured:true
@@ -321,7 +326,7 @@ const PRODUCTS = [
     name:"ByBozo Sea Breeze",
     tags:["original","унисекс"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/bybozo sea breeze.jpg",
+    image:"images/perfumes/bybozo-sea-breeze.webp",
     sizes:[{label:"10 мл",price:2048}, {label:"20 мл",price:4094}, {label:"30 мл",price:6141}, ],
     sale:false,
     featured:true
@@ -335,7 +340,7 @@ const PRODUCTS = [
   name: "Yara",
   tags: ["lattafa", "yara", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/lattafa yara.jpg",
+  image: "images/perfumes/lattafa-yara.webp",
   sizes: [
     { label: "10 мл", price: 288 },
     { label: "12 мл", price: 360 },
@@ -358,7 +363,7 @@ const PRODUCTS = [
   name: "Tilia",
   tags: ["marc antoine barrois", "tilia", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/marc antoine barrois tilia.jpg",
+  image: "images/perfumes/marc-antoine-barrois-tilia.webp",
   sizes: [
     { label: "10 мл", price: 468 },
     { label: "12 мл", price: 585 },
@@ -381,7 +386,7 @@ const PRODUCTS = [
   name: "Mojave Ghost",
   tags: ["byredo", "mojave ghost", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/byredo mojave ghost.jpg",
+  image: "images/perfumes/byredo-mojave-ghost.webp",
   sizes: [
     { label: "10 мл", price: 384 },
     { label: "12 мл", price: 480 },
@@ -404,7 +409,7 @@ const PRODUCTS = [
   name: "Eclat",
   tags: ["lanvin", "eclat", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/lanvin eclat.jpg",
+  image: "images/perfumes/lanvin-eclat.webp",
   sizes: [
     { label: "10 мл", price: 288 },
     { label: "12 мл", price: 360 },
@@ -427,7 +432,7 @@ const PRODUCTS = [
   name: "Crystal Love For Her",
   tags: ["attar collection", "crystal love", "crystal love for her", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/attar collection crystal love for her.jpg",
+  image: "images/perfumes/attar-collection-crystal-love-for-her.webp",
   sizes: [
     { label: "10 мл", price: 324 },
     { label: "12 мл", price: 405 },
@@ -450,7 +455,7 @@ const PRODUCTS = [
   name: "Today",
   tags: ["avon", "today", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/avon today.jpg",
+  image: "images/perfumes/avon-today.webp",
   sizes: [
     { label: "10 мл", price: 324 },
     { label: "12 мл", price: 405 },
@@ -473,7 +478,7 @@ const PRODUCTS = [
   name: "Interlude",
   tags: ["amouage", "interlude", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/amouage interlude.jpg",
+  image: "images/perfumes/amouage-interlude.webp",
   sizes: [
     { label: "10 мл", price: 396 },
     { label: "12 мл", price: 495 },
@@ -496,7 +501,7 @@ const PRODUCTS = [
   name: "L'Interdit Rouge",
   tags: ["givenchy", "l'interdit", "l'interdit rouge", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/givenchy l'interdit rouge.jpg",
+  image: "images/perfumes/givenchy-l-interdit-rouge.webp",
   sizes: [
     { label: "10 мл", price: 552 },
     { label: "12 мл", price: 690 },
@@ -519,7 +524,7 @@ const PRODUCTS = [
   name: "My Way Intense",
   tags: ["giorgio armani", "my way", "my way intense", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/giorgio armani my way intense.jpg",
+  image: "images/perfumes/giorgio-armani-my-way-intense.webp",
   sizes: [
     { label: "10 мл", price: 375 },
     { label: "12 мл", price: 465 },
@@ -542,7 +547,7 @@ const PRODUCTS = [
   name: "Marfa",
   tags: ["memo paris", "marfa", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/memo paris marfa.jpg",
+  image: "images/perfumes/memo-paris-marfa.webp",
   sizes: [
     { label: "10 мл", price: 360 },
     { label: "12 мл", price: 432 },
@@ -565,7 +570,7 @@ const PRODUCTS = [
   name: "Paradoxe",
   tags: ["prada", "paradoxe", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/prada paradoxe.jpg",
+  image: "images/perfumes/prada-paradoxe.webp",
   sizes: [
     { label: "10 мл", price: 636 },
     { label: "12 мл", price: 795 },
@@ -588,7 +593,7 @@ const PRODUCTS = [
   name: "Oriana",
   tags: ["parfums de marly", "oriana", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/parfums de marly oriana.jpg",
+  image: "images/perfumes/parfums-de-marly-oriana.webp",
   sizes: [
     { label: "10 мл", price: 396 },
     { label: "12 мл", price: 495 },
@@ -611,7 +616,7 @@ const PRODUCTS = [
   name: "Soleil de Capri",
   tags: ["montale", "soleil de capri", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/montale soleil de capri.jpg",
+  image: "images/perfumes/montale-soleil-de-capri.webp",
   sizes: [
     { label: "10 мл", price: 252 },
     { label: "12 мл", price: 315 },
@@ -634,7 +639,7 @@ const PRODUCTS = [
   name: "Pour Femme",
   tags: ["lacoste", "pour femme", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/lacoste pour femme.jpg",
+  image: "images/perfumes/lacoste-pour-femme.webp",
   sizes: [
     { label: "10 мл", price: 288 },
     { label: "12 мл", price: 360 },
@@ -657,7 +662,7 @@ const PRODUCTS = [
   name: "Nejma 7",
   tags: ["nejma", "nejma 7", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/nejma 7.jpg",
+  image: "images/perfumes/nejma-7.webp",
   sizes: [
     { label: "10 мл", price: 444 },
     { label: "12 мл", price: 555 },
@@ -680,7 +685,7 @@ const PRODUCTS = [
   name: "Bitter Peach",
   tags: ["tom ford", "bitter peach", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/tom ford bitter peach.jpg",
+  image: "images/perfumes/tom-ford-bitter-peach.webp",
   sizes: [
     { label: "10 мл", price: 444 },
     { label: "12 мл", price: 555 },
@@ -703,7 +708,7 @@ const PRODUCTS = [
   name: "Vanilla Sex",
   tags: ["tom ford", "vanilla", "vanilla sex", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/tom ford vanilla sex.jpg",
+  image: "images/perfumes/tom-ford-vanilla-sex.webp",
   sizes: [
     { label: "10 мл", price: 444 },
     { label: "12 мл", price: 555 },
@@ -726,7 +731,7 @@ const PRODUCTS = [
   name: "Pure Musc For Her",
   tags: ["narciso rodriguez", "pure musc", "pure musc for her", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/narciso rodriguez pure musc for her.jpg",
+  image: "images/perfumes/narciso-rodriguez-pure-musc-for-her.webp",
   sizes: [
     { label: "10 мл", price: 612 },
     { label: "12 мл", price: 765 },
@@ -749,7 +754,7 @@ const PRODUCTS = [
   name: "Acqua di Giò Parfum",
   tags: ["giorgio armani", "acqua di gio", "acqua di gio parfum", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/giorgio armani acqua di gio parfum.jpg",
+  image: "images/perfumes/giorgio-armani-acqua-di-gio-parfum.webp",
   sizes: [
     { label: "10 мл", price: 276 },
     { label: "12 мл", price: 345 },
@@ -772,7 +777,7 @@ const PRODUCTS = [
   name: "Modern Princess",
   tags: ["lanvin", "modern princess", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/lanvin modern princess.jpg",
+  image: "images/perfumes/lanvin-modern-princess.webp",
   sizes: [
     { label: "10 мл", price: 444 },
     { label: "12 мл", price: 555 },
@@ -795,7 +800,7 @@ const PRODUCTS = [
   name: "Blanche",
   tags: ["byredo", "blanche", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/byredo blanche.jpg",
+  image: "images/perfumes/byredo-blanche.webp",
   sizes: [
     { label: "10 мл", price: 372 },
     { label: "12 мл", price: 465 },
@@ -818,7 +823,7 @@ const PRODUCTS = [
   name: "Hayati",
   tags: ["attar collection", "hayati", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/attar collection hayati.jpg",
+  image: "images/perfumes/attar-collection-hayati.webp",
   sizes: [
     { label: "10 мл", price: 327 },
     { label: "12 мл", price: 405 },
@@ -841,7 +846,7 @@ const PRODUCTS = [
   name: "Delina",
   tags: ["parfums de marly", "delina", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/parfums de marly delina.jpg",
+  image: "images/perfumes/parfums-de-marly-delina.webp",
   sizes: [
     { label: "10 мл", price: 384 },
     { label: "12 мл", price: 480 },
@@ -864,7 +869,7 @@ const PRODUCTS = [
   name: "My Land",
   tags: ["trussardi", "my land", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/trussardi my land.jpg",
+  image: "images/perfumes/trussardi-my-land.webp",
   sizes: [
     { label: "10 мл", price: 432 },
     { label: "12 мл", price: 540 },
@@ -888,7 +893,7 @@ const PRODUCTS = [
   name: "Cassiopea",
   tags: ["tiziana terenzi", "cassiopea", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/tiziana terenzi cassiopea.jpg",
+  image: "images/perfumes/tiziana-terenzi-cassiopea.webp",
   sizes: [
     { label: "10 мл", price: 360 },
     { label: "12 мл", price: 432 },
@@ -911,7 +916,7 @@ const PRODUCTS = [
   name: "Pour Femme Timeless",
   tags: ["lacoste", "pour femme timeless", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/lacoste pour femme timeless.jpg",
+  image: "images/perfumes/lacoste-pour-femme-timeless.webp",
   sizes: [
     { label: "10 мл", price: 360 },
     { label: "12 мл", price: 432 },
@@ -934,7 +939,7 @@ const PRODUCTS = [
   name: "For Her",
   tags: ["narciso rodriguez", "for her", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/narciso rodriguez for her.jpg",
+  image: "images/perfumes/narciso-rodriguez-for-her.webp",
   sizes: [
     { label: "10 мл", price: 360 },
     { label: "12 мл", price: 432 },
@@ -957,7 +962,7 @@ const PRODUCTS = [
   name: "Idole",
   tags: ["lancome", "idole", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/lancome idole.jpg",
+  image: "images/perfumes/lancome-idole.webp",
   sizes: [
     { label: "10 мл", price: 384 },
     { label: "12 мл", price: 480 },
@@ -980,7 +985,7 @@ const PRODUCTS = [
   name: "Ganymede",
   tags: ["marc antoine barrois", "ganymede", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/marc antoine barrois ganymede.jpg",
+  image: "images/perfumes/marc-antoine-barrois-ganymede.webp",
   sizes: [
     { label: "10 мл", price: 1380 },
     { label: "12 мл", price: 1725 },
@@ -1003,7 +1008,7 @@ const PRODUCTS = [
   name: "Good Girl Gone Bad",
   tags: ["kilian", "good girl gone bad", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/kilian good girl gone bad.jpg",
+  image: "images/perfumes/kilian-good-girl-gone-bad.webp",
   sizes: [
     { label: "10 мл", price: 576 },
     { label: "12 мл", price: 720 },
@@ -1026,7 +1031,7 @@ const PRODUCTS = [
   name: "No 4 Apres",
   tags: ["thomas kosmala", "no 4 apres", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/thomas kosmala no 4 apres.jpg",
+  image: "images/perfumes/thomas-kosmala-no-4-apres.webp",
   sizes: [
     { label: "10 мл", price: 540 },
     { label: "12 мл", price: 675 },
@@ -1049,7 +1054,7 @@ const PRODUCTS = [
   name: "Blue Seduction",
   tags: ["antonio banderas", "blue", "blue seduction", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/antonio banderas blue.jpg",
+  image: "images/perfumes/antonio-banderas-blue.webp",
   sizes: [
     { label: "10 мл", price: 300 },
     { label: "12 мл", price: 375 },
@@ -1072,7 +1077,7 @@ const PRODUCTS = [
   name: "Guidance",
   tags: ["amouage", "guidance", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/amouage guidance.jpg",
+  image: "images/perfumes/amouage-guidance.webp",
   sizes: [
     { label: "10 мл", price: 876 },
     { label: "12 мл", price: 1095 },
@@ -1095,7 +1100,7 @@ const PRODUCTS = [
   name: "Baccarat Rouge 540",
   tags: ["maison francis kurkdjian", "baccarat rouge 540", "baccarat", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/baccarat rouge 540.jpg",
+  image: "images/perfumes/baccarat-rouge-540.webp",
   sizes: [
     { label: "10 мл", price: 648 },
     { label: "12 мл", price: 810 },
@@ -1118,7 +1123,7 @@ const PRODUCTS = [
   name: "Lacoste White",
   tags: ["lacoste", "lacoste white", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/lacoste white.jpg",
+  image: "images/perfumes/lacoste-white.webp",
   sizes: [
     { label: "10 мл", price: 288 },
     { label: "12 мл", price: 360 },
@@ -1141,7 +1146,7 @@ const PRODUCTS = [
   name: "Almaz",
   tags: ["kajal", "almaz", "унисекс", "unisex"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/kajal almaz.jpg",
+  image: "images/perfumes/kajal-almaz.webp",
   sizes: [
     { label: "10 мл", price: 504 },
     { label: "12 мл", price: 630 },
@@ -1164,7 +1169,7 @@ const PRODUCTS = [
   name: "Acqua di Gio",
   tags: ["giorgio armani", "acqua di gio", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/acqua di gio giorgio armani.jpg",
+  image: "images/perfumes/acqua-di-gio-giorgio-armani.webp",
   sizes: [
     { label: "10 мл", price: 327 },
     { label: "12 мл", price: 405 },
@@ -1187,7 +1192,7 @@ const PRODUCTS = [
   name: "Chance Eau Fraîche",
   tags: ["chanel", "chance", "chance fresh", "chance eau fraiche", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel chance eau fraiche.jpg",
+  image: "images/perfumes/chanel-chance-eau-fraiche.webp",
   sizes: [
     { label: "10 мл", price: 372 },
     { label: "12 мл", price: 465 },
@@ -1210,7 +1215,7 @@ const PRODUCTS = [
   name: "Eros",
   tags: ["versace", "eros", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/versace eros.jpg",
+  image: "images/perfumes/versace-eros.webp",
   sizes: [
     { label: "10 мл", price: 288 },
     { label: "12 мл", price: 360 },
@@ -1233,7 +1238,7 @@ const PRODUCTS = [
   name: "Libre",
   tags: ["yves saint laurent", "ysl", "libre", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/ysl libre.jpg",
+  image: "images/perfumes/ysl-libre.webp",
   sizes: [
     { label: "10 мл", price: 384 },
     { label: "12 мл", price: 480 },
@@ -1256,7 +1261,7 @@ const PRODUCTS = [
   name: "Black Afgano",
   tags: ["nasomatto", "black afgano", "afgano", "unisex", "унисекс"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/nasomatto black afgano.jpg",
+  image: "images/perfumes/nasomatto-black-afgano.webp",
   sizes: [
     { label: "10 мл", price: 1164 },
     { label: "12 мл", price: 1455 },
@@ -1279,7 +1284,7 @@ const PRODUCTS = [
   name: "Platinum Égoïste",
   tags: ["chanel", "platinum egoiste", "egoiste", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel platinum egoiste.jpg",
+  image: "images/perfumes/chanel-platinum-egoiste.webp",
   sizes: [
     { label: "10 мл", price: 264 },
     { label: "12 мл", price: 330 },
@@ -1302,7 +1307,7 @@ const PRODUCTS = [
   name: "Bleu de Chanel",
   tags: ["chanel", "bleu de chanel", "blue de chanel", "мужской", "men"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/bleu de chanel.jpg",
+  image: "images/perfumes/bleu-de-chanel.webp",
   sizes: [
     { label: "10 мл", price: 327 },
     { label: "12 мл", price: 405 },
@@ -1325,7 +1330,7 @@ const PRODUCTS = [
   name: "Comme une Evidence",
   tags: ["yves rocher", "comme une evidence", "evidence", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/yves rocher comme une evidence.jpg",
+  image: "images/perfumes/yves-rocher-comme-une-evidence.webp",
   sizes: [
     { label: "10 мл", price: 327 },
     { label: "12 мл", price: 405 },
@@ -1348,7 +1353,7 @@ const PRODUCTS = [
   name: "Coco Mademoiselle",
   tags: ["chanel", "coco mademoiselle", "mademoiselle", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/chanel coco mademoiselle.jpg",
+  image: "images/perfumes/chanel-coco-mademoiselle.webp",
   sizes: [
     { label: "10 мл", price: 312 },
     { label: "12 мл", price: 390 },
@@ -1371,7 +1376,7 @@ const PRODUCTS = [
   name: "Anthology L'Imperatrice 3",
   tags: ["dolce&gabbana", "d&g", "l'imperatrice", "l'imperatrice 3", "anthology", "женский", "women"],
   description: "парфюмерия на разлив .",
-  image: "images/perfumes/dg limperatrice 3.jpg",
+  image: "images/perfumes/dg-limperatrice-3.webp",
   sizes: [
     { label: "10 мл", price: 327 },
     { label: "12 мл", price: 405 },
@@ -1394,7 +1399,7 @@ const PRODUCTS = [
     name:"Allure Homme Sport Chanel",
     tags:["original","мужской"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/allure homme sport chanel.jpg",
+    image:"images/perfumes/allure-homme-sport-chanel.webp",
     sizes:[{label:"10 мл",price:2710}],
     sale:false,
     featured:true
@@ -1408,7 +1413,7 @@ const PRODUCTS = [
     name:"Dolce Gabbana Lily",
     tags:["original","женский"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/dolce gabbana lily.jpg",
+    image:"images/perfumes/dolce-gabbana-lily.webp",
     sizes:[{label:"10 мл",price:1538}, {label:"20 мл",price:2976}, {label:"30 мл",price:4314}],
     sale:false,
     featured:true
@@ -1422,7 +1427,7 @@ const PRODUCTS = [
     name:"Acqua di Gio Giorgio Armani",
     tags:["original","мужской"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/acqua di gio giorgio armani.jpg",
+    image:"images/perfumes/acqua-di-gio-giorgio-armani.webp",
     sizes:[{label:"10 мл",price:1231}, {label:"20 мл",price:2362}, {label:"30 мл",price:4093}],
     sale:false,
     featured:true
@@ -1436,7 +1441,7 @@ const PRODUCTS = [
     name:"Sending love Zarkoperfume",
     tags:["original","унисекс"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/zarkoperfume sending love.jpg",
+    image:"images/perfumes/zarkoperfume-sending-love.webp",
     sizes:[{label:"10 мл",price:1594}],
     sale:false,
     featured:true
@@ -1450,7 +1455,7 @@ const PRODUCTS = [
     name: "Pink Molecule 090.09",
     tags: ["zarkoperfume", "pink molecule", "090.09", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/pink molecule 090.09.jpg",
+    image: "images/perfumes/pink-molecule-090-09.webp",
     sizes: [
       { label: "10 мл", price: 663 },
       { label: "12 мл", price: 825 },
@@ -1474,7 +1479,7 @@ const PRODUCTS = [
     name: "Bal d'Afrique Byredo",
     tags: ["byredo", "bal d'afrique", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/bal d afrique byredo.jpg",
+    image: "images/perfumes/bal-d-afrique-byredo.webp",
     sizes: [
       { label: "10 мл", price: 480 },
       { label: "12 мл", price: 600 },
@@ -1497,7 +1502,7 @@ const PRODUCTS = [
     name: "Aqua Allegoria Mandarine Basilic",
     tags: ["guerlain", "aqua allegoria", "mandarine basilic", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/aqua allegoria mandarine basilic.jpg",
+    image: "images/perfumes/aqua-allegoria-mandarine-basilic.webp",
     sizes: [
       { label: "10 мл", price: 480 },
       { label: "12 мл", price: 720 },
@@ -1520,7 +1525,7 @@ const PRODUCTS = [
     name: "Angels' Share By Kilian",
     tags: ["kilian", "angels share", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/angels share kilian.jpg",
+    image: "images/perfumes/angels-share-kilian.webp",
     sizes: [
       { label: "10 мл", price: 480 },
       { label: "12 мл", price: 720 },
@@ -1543,7 +1548,7 @@ const PRODUCTS = [
     name: "Creed Aventus",
     tags: ["creed", "aventus", "man", "мужской"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/creed aventus.jpg",
+    image: "images/perfumes/creed-aventus.webp",
     sizes: [
       { label: "10 мл", price: 948 },
       { label: "12 мл", price: 1185 },
@@ -1566,7 +1571,7 @@ const PRODUCTS = [
     name: "Black Opium",
     tags: ["ysl", "black opium", "opium black", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/black opium.jpg",
+    image: "images/perfumes/black-opium.webp",
     sizes: [
       { label: "10 мл", price: 327 },
       { label: "12 мл", price: 405 },
@@ -1589,7 +1594,7 @@ const PRODUCTS = [
     name: "Victoria's Secret Bombshell",
     tags: ["victorias secret", "bombshell", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/victorias secret bombshell.jpg",
+    image: "images/perfumes/victorias-secret-bombshell.webp",
     sizes: [
       { label: "10 мл", price: 264 },
       { label: "12 мл", price: 330 },
@@ -1612,7 +1617,7 @@ const PRODUCTS = [
     name: "Tiziana Terenzi Kirke",
     tags: ["tiziana terenzi", "kirke", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/tiziana terenzi kirke.jpg",
+    image: "images/perfumes/tiziana-terenzi-kirke.webp",
     sizes: [
       { label: "10 мл", price: 912 },
       { label: "12 мл", price: 1140 },
@@ -1635,7 +1640,7 @@ const PRODUCTS = [
     name: "Bvlgari Tygar",
     tags: ["bvlgari", "tygar", "le gemme", "man", "мужской"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/bvlgari tygar.jpg",
+    image: "images/perfumes/bvlgari-tygar.webp",
     sizes: [
       { label: "10 мл", price: 1332 },
       { label: "12 мл", price: 1665 },
@@ -1658,7 +1663,7 @@ const PRODUCTS = [
     name:"Dolce Gabbana Light Blue",
     tags:["original","женский"],
     description:"Оригинальная парфюмерия.",
-    image:"images/perfumes/dolce gabbana light blue.jpg",
+    image:"images/perfumes/dolce-gabbana-light-blue.webp",
     sizes:[{label:"10 мл",price:2876}],
     sale:false,
     featured:true
@@ -1672,7 +1677,7 @@ const PRODUCTS = [
     name: "Women's Secret Candy",
     tags: ["womens secret", "candy", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/womens secret candy.jpg",
+    image: "images/perfumes/womens-secret-candy.webp",
     sizes: [
       { label: "10 мл", price: 264 },
       { label: "12 мл", price: 330 },
@@ -1695,7 +1700,7 @@ const PRODUCTS = [
     name: "Sauvage Deluxe",
     tags: ["dior", "sauvage", "man", "мужской"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/sauvage deluxe.jpg",
+    image: "images/perfumes/sauvage-deluxe.webp",
     sizes: [
       { label: "10 мл", price: 612 },
       { label: "12 мл", price: 765 },
@@ -1718,7 +1723,7 @@ const PRODUCTS = [
     name: "Versace Bright Crystal",
     tags: ["versace", "bright crystal", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/versace bright crystal.jpg",
+    image: "images/perfumes/versace-bright-crystal.webp",
     sizes: [
       { label: "10 мл", price: 327 },
       { label: "12 мл", price: 405 },
@@ -1741,7 +1746,7 @@ const PRODUCTS = [
     name: "Boss Ma Vie",
     tags: ["hugo boss", "boss ma vie", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/boss ma vie.jpg",
+    image: "images/perfumes/boss-ma-vie.webp",
     sizes: [
       { label: "10 мл", price: 312 },
       { label: "12 мл", price: 390 },
@@ -1764,7 +1769,7 @@ const PRODUCTS = [
     name: "L'Eau Par Kenzo",
     tags: ["kenzo", "par kenzo", "l'eau par kenzo", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/leau par kenzo.jpg",
+    image: "images/perfumes/leau-par-kenzo.webp",
     sizes: [
       { label: "10 мл", price: 276 },
       { label: "12 мл", price: 345 },
@@ -1787,7 +1792,7 @@ const PRODUCTS = [
     name: "Molecule 02 Deluxe",
     tags: ["molecule 02", "escentric molecules", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/molecule 02 deluxe.jpg",
+    image: "images/perfumes/molecule-02-deluxe.webp",
     sizes: [
       { label: "10 мл", price: 1332 },
       { label: "12 мл", price: 1665 },
@@ -1818,7 +1823,7 @@ const PRODUCTS = [
       "унисекс"
     ],
     description: "парфюмерия на разлив.",
-    image: "/images/perfumes/tobacco vanille tom ford.jpg",
+    image: "images/perfumes/tobacco-vanille-tom-ford.webp",
     sizes: [
       {label: "10 мл", price: 327},
       {label: "12 мл", price: 405},
@@ -1848,7 +1853,7 @@ const PRODUCTS = [
       "унисекс"
     ],
     description: "парфюмерия на разлив.",
-    image: "/images/perfumes/xerjoff naxos 1861.jpg",
+    image: "images/perfumes/xerjoff-naxos-1861.webp",
     sizes: [
       {label: "10 мл", price: 528},
       {label: "12 мл", price: 660},
@@ -1879,7 +1884,7 @@ const PRODUCTS = [
       "унисекс"
     ],
     description: "парфюмерия на разлив.",
-    image: "/images/perfumes/jo malone wood sage sea salt.jpg",
+    image: "images/perfumes/jo-malone-wood-sage-sea-salt.webp",
     sizes: [
       {label: "10 мл", price: 411},
       {label: "12 мл", price: 510},
@@ -1905,7 +1910,7 @@ const PRODUCTS = [
     name: "Chanel Chance",
     tags: ["chanel", "chance", "chanel chance", "woman", "женский"],
     description: "парфюмерия на разлив.",
-    image: "images/perfumes/chanel chance.jpg",
+    image: "images/perfumes/chanel-chance.webp",
     sizes: [
       {label: "10 мл", price: 288},
       {label: "12 мл", price: 360},
@@ -1931,7 +1936,7 @@ const PRODUCTS = [
     name: "Versace Versense",
     tags: ["versace", "versense", "versace versense", "woman", "женский"],
     description: "парфюмерия на разлив.",
-    image: "images/perfumes/versace versense.jpg",
+    image: "images/perfumes/versace-versense.webp",
     sizes: [
       {label: "10 мл", price: 327},
       {label: "12 мл", price: 405},
@@ -1957,7 +1962,7 @@ const PRODUCTS = [
     name: "Zen Shiseido",
     tags: ["shiseido", "zen shiseido", "zen", "woman", "женский"],
     description: "парфюмерия на разлив.",
-    image: "images/perfumes/zen shiseido.jpg",
+    image: "images/perfumes/zen-shiseido.webp",
     sizes: [
       {label: "10 мл", price: 312},
       {label: "12 мл", price: 390},
@@ -1980,7 +1985,7 @@ const PRODUCTS = [
     name: "Allure Homme Sport Chanel",
     tags: ["chanel", "allure homme sport", "man", "мужской"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/allure homme sport chanel.jpg",
+    image: "images/perfumes/allure-homme-sport-chanel.webp",
     sizes: [
       { label: "10 мл", price: 264 },
       { label: "12 мл", price: 330 },
@@ -2003,7 +2008,7 @@ const PRODUCTS = [
     name: "Bois Impérial Essential Parfums",
     tags: ["essential parfums", "bois imperial", "unisex", "унисекс"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/bois imperial essential parfums.jpg",
+    image: "images/perfumes/bois-imperial-essential-parfums.webp",
     sizes: [
       { label: "10 мл", price: 663 },
       { label: "12 мл", price: 825 },
@@ -2027,7 +2032,7 @@ const PRODUCTS = [
     name: "Versace Eau Fraiche",
     tags: ["versace", "eau fraiche", "fresh", "man", "мужской"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/versace eau fraiche.jpg",
+    image: "images/perfumes/versace-eau-fraiche.webp",
     sizes: [
       { label: "10 мл", price: 360 },
       { label: "12 мл", price: 432 },
@@ -2050,7 +2055,7 @@ const PRODUCTS = [
     name: "Invictus Paco Rabanne",
     tags: ["paco rabanne", "invictus", "man", "мужской"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/invictus paco rabanne.jpg",
+    image: "images/perfumes/invictus-paco-rabanne.webp",
     sizes: [
       { label: "10 мл", price: 389 },
       { label: "12 мл", price: 486 },
@@ -2073,7 +2078,7 @@ const PRODUCTS = [
     name: "Dolce & Gabbana Light Blue",
     tags: ["dolce gabbana", "d&g", "light blue", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/dolce gabbana light blue.jpg",
+    image: "images/perfumes/dolce-gabbana-light-blue.webp",
     sizes: [
       { label: "10 мл", price: 288 },
       { label: "12 мл", price: 360 },
@@ -2096,7 +2101,7 @@ const PRODUCTS = [
     name: "J'adore Dior",
     tags: ["dior", "jadore", "j'adore", "woman", "женский"],
     description: "парфюмерия на разлив .",
-    image: "images/perfumes/jadore dior.jpg",
+    image: "images/perfumes/jadore-dior.webp",
     sizes: [
       { label: "10 мл", price: 276 },
       { label: "12 мл", price: 345 },
@@ -2120,7 +2125,7 @@ const PRODUCTS = [
     name:"Lanvin Marry me",
     tags:["lanvin","marry me","woman","женский"],
     description:"парфюмерия на разлив .",
-    image:"images/perfumes/lanvin marry me.jpg",
+    image:"images/perfumes/lanvin-marry-me.webp",
     sizes:[{label:"10 мл",price:312}, {label:"12 мл",price:374}, {label:"15 мл",price:468}, {label:"20 мл",price:624}, {label:"25 мл",price:780}, {label:"30 мл",price:936}, {label:"50 мл",price:1560}, {label:"100 мл",price:3120}],
     sale:false,
     featured:true
@@ -2134,7 +2139,7 @@ const PRODUCTS = [
     name:"СБ0001",
     tags:["muncuq","бижутерия","бусины"],
     description:"Бижутерия из бусин.",
-    image:"images/jewelry/СБ0001.jpg",
+    image:"images/jewelry/sb0001.webp",
     sizes:[{label:"1 шт",price:947}],
     sale:false,
     featured:true
@@ -2148,10 +2153,115 @@ const PRODUCTS = [
     name:"СГ0001",
     tags:["gil","бижутерия","глина"],
     description:"Бижутерия ручной работы из глины.",
-    image:"images/jewelry/СГ0001.jpg",
+    image:"images/jewelry/sg0001.webp",
     sizes:[{label:"1 шт",price:557}],
     sale:false,
     featured:true
+  },
+
+
+  {
+    id:"j3",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0002",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0002.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
+  },
+
+  {
+    id:"j4",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0003",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0003.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
+  },
+
+  {
+    id:"j5",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0004",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0004.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
+  },
+
+  {
+    id:"j6",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0005",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0005.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
+  },
+
+  {
+    id:"j7",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0006",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0006.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
+  },
+
+  {
+    id:"j8",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0007",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0007.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
+  },
+
+  {
+    id:"j9",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0008",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0008.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
+  },
+
+  {
+    id:"j10",
+    type:"jewelry",
+    category:"глина",
+    name:"СГ0009",
+    tags:["gil","бижутерия","глина"],
+    description:"Бижутерия ручной работы из глины.",
+    image:"images/jewelry/sg0009.webp",
+    sizes:[{label:"1 шт",price:0}],   // ← впишите цену
+    sale:false,
+    featured:false
   },
 
   /* CAR */
@@ -2163,7 +2273,7 @@ const PRODUCTS = [
     name:"Машины флаконы 14",
     tags:["car","флаконы","машина","unisex"],
     description:"Для машины флаконы.",
-    image:"images/car/car unisex4.jpg",
+    image:"images/car/car-unisex4.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2176,7 +2286,7 @@ const PRODUCTS = [
     name:"Машины флаконы 13",
     tags:["car","флаконы","машина","unisex"],
     description:"Для машины флаконы.",
-    image:"images/car/car unisex3.jpg",
+    image:"images/car/car-unisex3.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2189,7 +2299,7 @@ const PRODUCTS = [
     name:"Машины флаконы 12",
     tags:["car","флаконы","машина","unisex"],
     description:"Для машины флаконы.",
-    image:"images/car/car unisex2.jpg",
+    image:"images/car/car-unisex2.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2202,7 +2312,7 @@ const PRODUCTS = [
     name:"Машины флаконы 11",
     tags:["car","флаконы","машина","unisex"],
     description:"Для машины флаконы.",
-    image:"images/car/car unisex1.jpg",
+    image:"images/car/car-unisex1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2215,7 +2325,7 @@ const PRODUCTS = [
     name:"Машины флаконы 10",
     tags:["car","флаконы","машина","woman"],
     description:"Для машины флаконы.",
-    image:"images/car/car woman1.jpg",
+    image:"images/car/car-woman1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2228,7 +2338,7 @@ const PRODUCTS = [
     name:"Машины флаконы 9",
     tags:["car","флаконы","машина","man"],
     description:"Для машины флаконы.",
-    image:"images/car/car man5.jpg",
+    image:"images/car/car-man5.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2241,7 +2351,7 @@ const PRODUCTS = [
     name:"Машины флаконы 8",
     tags:["car","флаконы","машина","man"],
     description:"Для машины флаконы.",
-    image:"images/car/car man4.jpg",
+    image:"images/car/car-man4.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2254,7 +2364,7 @@ const PRODUCTS = [
     name:"Машины флаконы 7",
     tags:["car","флаконы","машина","man"],
     description:"Для машины флаконы.",
-    image:"images/car/car man3.jpg",
+    image:"images/car/car-man3.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2267,7 +2377,7 @@ const PRODUCTS = [
     name:"Машины флаконы 6",
     tags:["car","флаконы","машина","man"],
     description:"Для машины флаконы.",
-    image:"images/car/car man2.jpg",
+    image:"images/car/car-man2.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2281,7 +2391,7 @@ const PRODUCTS = [
     name:"Машины флаконы 5",
     tags:["car","флаконы","машина","man"],
     description:"Для машины флаконы.",
-    image:"images/car/car man1.jpg",
+    image:"images/car/car-man1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2294,7 +2404,7 @@ const PRODUCTS = [
     name:"Машины флаконы 4",
     tags:["car","флаконы","машина"],
     description:"Для машины флаконы.",
-    image:"images/car/car4.jpg",
+    image:"images/car/car4.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2307,7 +2417,7 @@ const PRODUCTS = [
     name:"Машины флаконы 3",
     tags:["car","флаконы","машина"],
     description:"Для машины флаконы.",
-    image:"images/car/car3.jpg",
+    image:"images/car/car3.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2320,7 +2430,7 @@ const PRODUCTS = [
     name:"Машины флаконы 2",
     tags:["car","флаконы","машина"],
     description:"Для машины флаконы.",
-    image:"images/car/car1.jpg",
+    image:"images/car/car1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2333,7 +2443,7 @@ const PRODUCTS = [
     name:"Машины флаконы 1",
     tags:["car","флаконы","машина"],
     description:"Для машины флаконы.",
-    image:"images/car/car2.jpg",
+    image:"images/car/car2.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2348,7 +2458,7 @@ const PRODUCTS = [
     name:"Детские флаконы унисекс 8",
     tags:["junior","флаконы","детский","unisex","унисекс"],
     description:"Детские флаконы унисекс.",
-    image:"images/junior/junior unisex1.jpg",
+    image:"images/junior/junior-unisex1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2361,7 +2471,7 @@ const PRODUCTS = [
     name:"Детские флаконы для девочек 7",
     tags:["junior","флаконы","детский","girl","для девочек"],
     description:"Детские флаконы для девочек.",
-    image:"images/junior/junior girl1.jpg",
+    image:"images/junior/junior-girl1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2374,7 +2484,7 @@ const PRODUCTS = [
     name:"Детские флаконы для малчика 6",
     tags:["junior","флаконы","детский","boy","малчик"],
     description:"Детские флаконы для малчика.",
-    image:"images/junior/junior boy2.jpg",
+    image:"images/junior/junior-boy2.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2387,7 +2497,7 @@ const PRODUCTS = [
     name:"Детские флаконы для малчика 5",
     tags:["junior","флаконы","детский","boy","малчик"],
     description:"Детские флаконы для малчика.",
-    image:"images/junior/junior boy1.jpg",
+    image:"images/junior/junior-boy1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2400,7 +2510,7 @@ const PRODUCTS = [
     name:"Детские флаконы 4",
     tags:["junior","флаконы","детский"],
     description:"Детские флаконы.",
-    image:"images/junior/junior4.jpg",
+    image:"images/junior/junior4.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2413,7 +2523,7 @@ const PRODUCTS = [
     name:"Детские флаконы 3",
     tags:["junior","флаконы","детский"],
     description:"Детские флаконы.",
-    image:"images/junior/junior3.jpg",
+    image:"images/junior/junior3.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2426,7 +2536,7 @@ const PRODUCTS = [
     name:"Детские флаконы 2",
     tags:["junior","флаконы","детский"],
     description:"Детские флаконы.",
-    image:"images/junior/junior2.jpg",
+    image:"images/junior/junior2.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2439,7 +2549,7 @@ const PRODUCTS = [
     name:"Детские флаконы 1",
     tags:["junior","флаконы","детский"],
     description:"Детские флаконы.",
-    image:"images/junior/junior1.jpg",
+    image:"images/junior/junior1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2454,7 +2564,7 @@ const PRODUCTS = [
     name:"Набор 6",
     tags:["box","флаконы","набор"],
     description:"5мл набор.",
-    image:"images/box/box6.jpg",
+    image:"images/box/box6.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2467,7 +2577,7 @@ const PRODUCTS = [
     name:"Набор 5",
     tags:["box","флаконы","набор"],
     description:"5мл набор.",
-    image:"images/box/box5.jpg",
+    image:"images/box/box5.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2480,7 +2590,7 @@ const PRODUCTS = [
     name:"Набор 4",
     tags:["box","флаконы","набор"],
     description:"5мл набор.",
-    image:"images/box/box4.jpg",
+    image:"images/box/box4.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2493,7 +2603,7 @@ const PRODUCTS = [
     name:"Набор 3",
     tags:["box","флаконы","набор"],
     description:"5мл набор.",
-    image:"images/box/box3.jpg",
+    image:"images/box/box3.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2506,7 +2616,7 @@ const PRODUCTS = [
     name:"Набор 2",
     tags:["box","флаконы","набор"],
     description:"5мл набор.",
-    image:"images/box/box2.jpg",
+    image:"images/box/box2.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true
@@ -2519,7 +2629,7 @@ const PRODUCTS = [
     name:"Набор 1",
     tags:["box","флаконы","набор"],
     description:"5мл набор.",
-    image:"images/box/box1.jpg",
+    image:"images/box/box1.webp",
     sizes:[{label:"1 шт",price:0}],
     sale:false,
     featured:true

@@ -2,131 +2,44 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Избранное | TutiBreath</title>
-<meta
-        name="description"
-        content="Парфюмерия на разлив Tuti Breath. Женские, мужские и унисекс ароматы в объёмах от 10 мл. Выберите аромат и оформите заказ."
-    >
-
-    <meta
-        name="keywords"
-        content="парфюмерия на разлив, духи на разлив, купить духи, купить парфюм, женская парфюмерия, мужская парфюмерия, унисекс парфюмерия, ароматы на разлив, парфюм от 10 мл, Tuti Breath, парфюмерия Екатеринбург"
-    >
-
-    <meta name="author" content="Tuti Breath">
-
-    <meta name="robots" content="index, follow">
-
-    <meta name="language" content="Russian">
-
-    <link
-        rel="canonical"
-        href="https://tutibreath.com/pages/favorites.html"
-    >
-
-    <meta property="og:type" content="website">
-
-    <meta
-        property="og:title"
-        content="Парфюмерия на разлив — Tuti Breath"
-    >
-
-    <meta
-        property="og:description"
-        content="Женские, мужские и унисекс ароматы на разлив. Объёмы от 10 мл."
-    >
-
-    <meta
-        property="og:url"
-        content="https://tutibreath.com/pages/favorites.html"
-    >
-
-    <meta
-        property="og:image"
-        content="https://tutibreath.com/images/logo/logo.jpeg"
-    >
-
-    <meta property="og:site_name" content="Tuti Breath">
-
-    <meta property="og:locale" content="ru_RU">
-
-    <link
-        rel="icon"
-        type="image/jpeg"
-        href="../images/logo/logo.jpeg"
-    >
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<meta name="description" content="Ваши избранные ароматы и бижутерия Tuti Breath.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fbf6ee">
+<link rel="canonical" href="https://tutibreath.com/pages/favorites.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tuti Breath"><meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Избранное | TutiBreath"><meta property="og:description" content="Ваши избранные ароматы и бижутерия Tuti Breath.">
+<meta property="og:url" content="https://tutibreath.com/pages/favorites.html"><meta property="og:image" content="https://tutibreath.com/images/logo/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../images/logo/favicon.png">
+<link rel="apple-touch-icon" href="../images/logo/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem("tb_theme");t=t?JSON.parse(t):(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Marck+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
-<header class="header">
-<a class="logo" href="../index.html"><span class="logo-mark">TB</span><span><b>TutiBreath</b><small>PARFUME</small></span></a>
-<nav class="desktop-nav">
-<a href="perfume.html">Парфюм</a>
-<a href="jewelry.html">Бижутерия</a>
-<a href="../index.html#sales">Скидки</a>
-<a href="favorites.html">♡ Избранное <i id="favCount">0</i></a>
-<a href="contact.html">Контакты</a>
-</nav>
-<a class="head-btn" href="../index.html">⌂</a>
-</header>
+<body data-page="favorites">
+<noscript><p style="padding:20px;text-align:center">Для работы каталога включите JavaScript. Или напишите нам в WhatsApp: +7 993 519-05-92</p></noscript>
 <main>
-<section class="page-hero">
-<p class="eyebrow">ВАШ ВЫБОР</p>
-<h1>Избранное</h1>
-<p>Выбранные вами товары сохраняются на этом устройстве.</p>
-</section>
-<section class="section">
-<div class="row g-4 grid" id="favoriteGrid"></div>
-<div class="empty" id="empty">Пока ничего не выбрано.</div>
+
+<section class="page-hero"><div class="crumbs"><a href="../index.html">Главная</a> / Избранное</div><h1>Избранное</h1><p>Выбранные товары хранятся на этом устройстве.</p></section>
+<section class="section" style="margin-top:28px">
+<div class="macts" id="favActions" style="margin-bottom:20px" hidden><button class="btn primary" id="favAll">Добавить всё в список заказа</button></div>
+<div class="grid" id="favGrid"></div>
+<div class="empty" id="favEmpty" hidden><b>Пока ничего нет</b>Нажмите на сердечко у любого аромата, чтобы сохранить его здесь.<br><a class="btn amber" href="perfume.html">Перейти в каталог</a></div>
 </section>
 </main>
-<footer><div class="logo"><span class="logo-mark">TB</span><span><b>TutiBreath</b><small>PARFUME</small></span></div><p>© 2026 TutiBreath. Все права защищены.</p></footer>
-<div class="modal" id="productModal">
-<div class="modal-backdrop" data-close></div>
-<article class="modal-box">
-<button class="close" data-close>×</button>
-<div class="modal-image" id="modalImage"></div>
-<div class="modal-info">
-<p class="eyebrow" id="modalCategory"></p>
-<h2 id="modalName"></h2>
-<p id="modalDescription"></p>
-<div id="modalSizes" class="sizes"></div>
-<div class="modal-actions">
-<button class="btn primary" id="modalOrder">Заказать — WhatsApp</button>
-<button class="btn" id="modalShare">↗ Поделиться</button>
-</div>
-</div>
-</article>
-</div>
-<nav class="bottom-nav">
-<a class="" href="../index.html"><i class="bi bi-house-door-fill"></i><span>Главная</span></a>
-<a class="" href="perfume.html"><i class="bi bi-stars"></i><span>Парфюм</span></a>
-<a class=" active" href="favorites.html"><i class="bi bi-heart-fill"></i><span>Избранное</span></a>
-<a class="" href="jewelry.html"><i class="bi bi-gem"></i><span>Бижутерия</span></a>
-<a class="" href="contact.html"><i class="bi bi-telephone-fill"></i><span>Контакты</span></a>
-</nav>
-<div class="toast" id="toast"></div>
+<script src="../data/config.js"></script>
 <script src="../data/products.js"></script>
+<script src="../data/meta.js"></script>
+<script src="../data/reviews.js"></script>
+<script src="../js/core.js"></script>
 <script src="../js/favorites.js"></script>
-<script src="../js/products.js"></script>
-<script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-function render(){
-  let a=PRODUCTS.filter(p=>isFavorite(p.id));
-  $("#favoriteGrid").innerHTML=a.map(productCard).join("");
-  $("#empty").style.display=a.length?"none":"block";
-  $("#favCount").textContent=favoriteCount();
-  $$("[data-fav]").forEach(x=>x.onclick=()=>{toggleFavorite(x.dataset.fav);render()});
-  $$("[data-open]").forEach(x=>x.onclick=()=>openProduct(x.dataset.open));
-  $$("[data-order]").forEach(x=>x.onclick=()=>orderProduct(x.dataset.order));
-}
-$$("[data-close]").forEach(x=>x.onclick=closeProduct);
-$("#modalOrder").onclick=()=>currentProduct&&orderProduct(currentProduct.id);
-$("#modalShare").onclick=()=>shareProduct();
-render();
-</script>
+<script src="../js/cart.js"></script>
+<script src="../js/cards.js"></script>
+<script src="../js/quiz.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/favpage.js"></script>
 </body>
 </html>
